@@ -433,14 +433,13 @@
     const L = state.lang;
     const ownerEl = $('headerOwnerName');
     const secEl = $('headerSectionTitle');
-    if (ownerEl) ownerEl.textContent = state.data.profile.name[L];
+    if (ownerEl) ownerEl.textContent = (state.data.profile.shortName && state.data.profile.shortName[L]) || state.data.profile.name[L];
     if (secEl) {
       const key = SECTION_TITLE_KEYS[state.activeSectionId] || 'nav.home';
       secEl.textContent = t(key);
     }
   }
 
-  // Extract concise 2-sentence lead so the 2-column Hero fits in a single screen
   function extractHeroLead(fullText) {
     const clean = String(fullText || '').trim();
     const parts = clean.split(/(?<=[.!؟])\s+/);

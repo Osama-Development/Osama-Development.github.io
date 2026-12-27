@@ -1422,3 +1422,15 @@ html[data-theme="light"] .mobile-menu-btn {
     color: inherit;
   }
 }
+
+html[data-theme="light"] .projects-toolbar {
+  background: #FFFFFF;
+  border-color: rgba(15, 23, 42, 0.13);
+  box-shadow: var(--shadow-card);
+}
+
+html[data-theme="light"] .search-input {
+  background: #F8FAFC;
+  border-color: rgba(15, 23, 42, 0.18);
+  color: #0F172A;
+}

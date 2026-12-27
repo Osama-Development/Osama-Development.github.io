@@ -5293,13 +5293,16 @@ html[lang="en"] .stat-eyebrow {
   }
 
   .hero-grid,
-  .about-grid,
+  .about-top-grid,
   .experience-layout,
   .dual-insights-grid,
   .academic-grid,
   .qualifications-grid,
   .skills-tier1-grid,
-  .contact-grid,
+  .skills-grid,
+  .contact-layout,
+  .form-row-2,
+  .modal-dossier-grid,
   .awards-list,
   .tier2-practices-grid,
   .insight-grid,
@@ -5313,6 +5316,85 @@ html[lang="en"] .stat-eyebrow {
   .courses-mini-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 14px;
+  }
+
+  .projects-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .filter-btn {
+    padding: 6px 10px;
+    font-size: 0.76rem;
+    white-space: nowrap;
+  }
+
+  .toolbar-controls {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .search-field {
+    width: 100%;
+  }
+
+  .modal-topbar {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .modal-meta-badges {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .modal-scroll-body {
+    padding: 14px;
+  }
+
+  .modal-stage-media {
+    min-height: 200px;
+    max-height: 260px;
+  }
+
+  .modal-thumbs {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 4px;
+  }
+
+  .modal-thumb-btn {
+    flex: 0 0 78px;
+    height: 52px;
+  }
+
+  .frame-code,
+  .architect-code,
+  .code-surface {
+    overflow-x: auto;
+    font-size: 0.72rem;
+  }
+
+  #statsGrid .stat-card {
+    min-height: 124px;
+    padding: 13px 14px;
+  }
+
+  #statsGrid .stat-value {
+    font-size: 1.55rem;
   }
 
   .projects-grid > .project-card,
