@@ -1,0 +1,3483 @@
+{
+  "meta": {
+    "lastUpdated": "2026-12-27",
+    "defaultLang": "ar"
+  },
+  "profile": {
+    "name": {
+      "ar": "أسامة مصطفى حميد عبدالوهاب دماج",
+      "en": "Osama Mustafa Hameed Abdulwahab Dammag"
+    },
+    "firstName": {
+      "ar": "أسامة",
+      "en": "OSAMA"
+    },
+    "lastName": {
+      "ar": "عبدالوهاب",
+      "en": "ABDULWAHAB"
+    },
+    "monogram": "OMD",
+    "title": {
+      "ar": "مهندس برمجيات | محلل ومصمم نظم",
+      "en": "Software Engineer | Systems Analyst & Designer"
+    },
+    "domains": {
+      "ar": [
+        "الأنظمة المؤسسية وتخطيط الموارد",
+        "تطوير التطبيقات المتكاملة",
+        "الذكاء الاصطناعي وهندسة البيانات",
+        "التدريب التقني"
+      ],
+      "en": [
+        "Enterprise & ERP Systems",
+        "Full-Stack Application Development",
+        "Applied AI & Data Engineering",
+        "Technical Training"
+      ]
+    },
+    "nationality": {
+      "ar": "يمني",
+      "en": "Yemeni"
+    },
+    "relocation": {
+      "ar": "جاهز للانتقال والعمل في المملكة العربية السعودية ودول الخليج",
+      "en": "Available for relocation and employment in Saudi Arabia and the Gulf region"
+    },
+    "statusBadge": {
+      "ar": "جاهز للانتقال · السعودية والخليج",
+      "en": "Open to Relocate · KSA & Gulf"
+    },
+    "location": {
+      "ar": "التعزية، تعز، الجمهورية اليمنية",
+      "en": "Al-Taiziyah, Taiz, Republic of Yemen"
+    },
+    "phone": "+967 780 569 897",
+    "email": "ossamaamostafa@gmail.com",
+    "links": {
+      "github": "https://Osama-Development.github.io"
+    },
+    "summary": {
+      "ar": "مهندس برمجيات ومحلل ومصمم نظم، ومعيد جامعي في تقنية المعلومات ونظم المعلومات، أجمع بين الممارسة الهندسية والخبرة الأكاديمية والبحث والتطوير التقني. أختص بتحليل العمليات المؤسسية والتجارية وتحويل احتياجات الأعمال إلى متطلبات هندسية ومعماريات برمجية ونماذج بيانات وحلول رقمية متكاملة، مع مراعاة كفاءة التشغيل وسلامة البيانات وقابلية التوسع والصيانة والاستدامة التقنية.\n\nتمتد خبرتي التطبيقية عبر دورة حياة تطوير البرمجيات، من دراسة المشكلات وتحليل الأنظمة وهندسة المتطلبات والتصميم المعماري، إلى تطوير التطبيقات وتكامل الخدمات والاختبار والنشر والدعم التقني. تشمل مجالات عملي أنظمة تخطيط موارد المؤسسات، والأنظمة المالية والمحاسبية، والتجارة الإلكترونية، والإدارة الأكاديمية، وتطبيقات الويب والهاتف وسطح المكتب، وحلول التشغيل المحلي والسحابي والهجين.\n\nأمارس البحث والتطوير في مجالات الذكاء الاصطناعي التطبيقي وهندسة المعرفة والبيانات والتحسين الخوارزمي والأنظمة الموزعة، وأوظّف منهجيات التطوير المعزّز بالذكاء الاصطناعي في تحويل المواصفات والتصاميم الهندسية إلى تطبيقات برمجية، وتوجيه عمليات التنفيذ ومراجعة المخرجات والتحقق من توافقها مع المتطلبات.\n\nوإلى جانب عملي الهندسي، أُدرّس مقررات جامعية تخصصية متقدمة في الذكاء الاصطناعي وإنترنت الأشياء والبرمجة التكاملية وقواعد البيانات وتطوير تطبيقات الويب، بخبرة في تدريس نحو 300 طالب وطالبة، والإشراف التقني على أكثر من 15 مشروعًا تطبيقيًا، والمشاركة في إدارة برنامج تدريبي جامعي شمل أكثر من 700 طالب وطالبة، وتدريب نحو 100 متدرب مباشرةً.",
+      "en": "Software Engineer, Systems Analyst and University Teaching Assistant in Information Technology and Information Systems, combining practical engineering experience with academic instruction, applied research and technology development. I specialize in analyzing organizational and commercial processes and translating business requirements into software architectures, data models and integrated digital solutions, with an emphasis on operational efficiency, data integrity, scalability, maintainability and long-term sustainability.\n\nMy practical experience spans the software development life cycle (SDLC), from problem analysis, requirements engineering and architectural design through application development, systems integration, testing, deployment and technical support. My areas of work include enterprise resource planning (ERP), financial and accounting systems, e-commerce, academic management platforms, web, mobile and desktop applications, and local, cloud and hybrid deployment environments.\n\nMy research and development activities encompass applied artificial intelligence, knowledge engineering, data engineering, algorithmic optimization and distributed systems. I incorporate AI-assisted and specification-driven development practices into software engineering workflows, directing coding agents to implement technical designs, reviewing generated outputs and validating application behavior against defined requirements.\n\nAlongside my engineering practice, I teach advanced undergraduate courses in Artificial Intelligence, the Internet of Things, Integrative Programming, Database Management and Web Application Development. My academic experience includes teaching approximately 300 students, supervising more than 15 applied technical projects, supporting the management of a university training program serving over 700 participants and directly training approximately 100 students."
+    },
+    "careerObjective": {
+      "ar": "أسعى إلى توظيف خبرتي الهندسية والأكاديمية في تطوير الأنظمة والمنتجات الرقمية التي تعالج تحديات تشغيلية ومؤسسية فعلية، والمساهمة في تحسين العمليات والتحول الرقمي وتكامل الأنظمة وتطبيقات الذكاء الاصطناعي، ضمن بيئة مهنية تدعم البحث والتطوير والابتكار والعمل الجماعي ونقل المعرفة. تشمل توجهاتي المهنية العمل في هندسة البرمجيات وتحليل وتصميم النظم، وتطوير وتنفيذ الأنظمة المؤسسية، وتكامل التطبيقات ودعمها، وهندسة الحلول الرقمية، والذكاء الاصطناعي التطبيقي وهندسة البيانات، والتدريب التقني والتعليم الأكاديمي. متاح للفرص المهنية والتعاون الهندسي والبحثي والتدريب التقني، ومستعد للانتقال والعمل في المملكة العربية السعودية ودول الخليج.",
+      "en": "I aim to apply my engineering and academic experience to the development of software systems and digital products that address practical business and operational challenges. I am particularly interested in contributing to business process improvement, digital transformation, systems integration and applied artificial intelligence within organizations that value engineering quality, research, innovation, collaboration and knowledge sharing. My professional interests include software engineering, systems analysis and design, enterprise application development and implementation, ERP solutions, application integration and support, digital solutions engineering, applied artificial intelligence, data engineering, technical training and higher education. Available for professional opportunities, engineering and research collaboration, and technical training engagements. Ready to relocate and work in Saudi Arabia and the Gulf region."
+    },
+    "aboutTagline": {
+      "ar": {
+        "line1": "هندسة نظم دقيقة،",
+        "line2": "وتنفيذ برمجي متكامل."
+      },
+      "en": {
+        "line1": "Precision Systems Engineering,",
+        "line2": "Full-Stack Execution."
+      }
+    },
+    "blueprintSnippet": {
+      "role": "Systems Architect & Full-Stack Engineer",
+      "focus": [
+        "ERP & Double-Entry Finance",
+        "Offline-First Sync (CDC)",
+        "RAG & CP-SAT Optimization"
+      ],
+      "relocation": "Saudi Arabia (Immediate)",
+      "status": "Available"
+    },
+    "shortName": {
+      "ar": "أسامة مصطفى دماج",
+      "en": "Osama Mustafa Dammag"
+    }
+  },
+  "stats": [
+    {
+      "id": "students",
+      "icon": "academic",
+      "eyebrow": {
+        "ar": "التدريس الجامعي",
+        "en": "ACADEMIC IMPACT"
+      },
+      "numeric": 300,
+      "suffix": "+",
+      "display": {
+        "ar": "300+",
+        "en": "300+"
+      },
+      "label": {
+        "ar": "طالب وطالبة في المقررات الجامعية",
+        "en": "Undergraduate Students Taught"
+      }
+    },
+    {
+      "id": "summer",
+      "icon": "leadership",
+      "eyebrow": {
+        "ar": "الإدارة والتدريب",
+        "en": "PROGRAM OPERATIONS"
+      },
+      "numeric": 700,
+      "suffix": "+",
+      "display": {
+        "ar": "700+",
+        "en": "700+"
+      },
+      "label": {
+        "ar": "طالب في البرنامج الصيفي (100 تدريب مباشر)",
+        "en": "Summer Program Students (100 Trained)"
+      }
+    },
+    {
+      "id": "supervised",
+      "icon": "mentorship",
+      "eyebrow": {
+        "ar": "الإشراف الهندسي",
+        "en": "PROJECT SUPERVISION"
+      },
+      "numeric": 15,
+      "suffix": "+",
+      "display": {
+        "ar": "15+",
+        "en": "15+"
+      },
+      "label": {
+        "ar": "مشروعًا طلابيًا تطبيقيًا تحت الإشراف",
+        "en": "Applied Projects Supervised"
+      }
+    },
+    {
+      "id": "timetabling",
+      "icon": "algorithm",
+      "eyebrow": {
+        "ar": "التحسين الخوارزمي",
+        "en": "CP-SAT SPEEDUP"
+      },
+      "numeric": 2,
+      "suffix": "m",
+      "display": {
+        "ar": "دقيقتان",
+        "en": "~2 Min"
+      },
+      "label": {
+        "ar": "توليد جداول جامعة مقابل شهر يدويًا (المركز الثالث)",
+        "en": "Schedule Generation vs. ~1 Month (3rd Place)"
+      }
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-algo",
+      "metric": {
+        "ar": "المركز الثالث · دقيقتان مقابل شهر",
+        "en": "3rd Place · ~2 Min vs. ~1 Month"
+      },
+      "title": {
+        "ar": "التميز الهندسي والخوارزمي",
+        "en": "Engineering & Algorithmic Achievement"
+      },
+      "description": {
+        "ar": "تحقيق المركز الثالث ضمن مشاريع التخرج بجامعة الحكمة، وتولّي هندسة وبرمجة محرك جدولة جامعية قائم على البرمجة بالقيود والتحسين الرياضي. ولّد المحرك الجداول في نحو دقيقتين مقابل شهر يدويًا، مع توصية الجامعة بتبنّيه واختباره ميدانيًا ببيانات كلية الصيدلة بجامعة صنعاء في أكتوبر 2025.",
+        "en": "Earned third place among graduation projects at Al-Hikma University by designing and programming a constraint-programming scheduling engine that generated university timetables in ~2 minutes vs. ~1 month manually, with field testing at Sana’a University Faculty of Pharmacy (Oct 2025)."
+      }
+    },
+    {
+      "id": "ach-teaching",
+      "metric": {
+        "ar": "نحو 300 طالب وطالبة",
+        "en": "~300 Undergraduate Students"
+      },
+      "title": {
+        "ar": "التميز الأكاديمي والتعليمي",
+        "en": "Academic Instruction & Educational Impact"
+      },
+      "description": {
+        "ar": "تدريس نحو 300 طالب وطالبة في التخصصات الحاسوبية، وتقديم مقررات جامعية متقدمة تجمع بين الأسس النظرية والتطبيقات الهندسية والبرمجية، وإعداد المحتوى الأكاديمي والمختبرات والأنشطة التعليمية التفاعلية.",
+        "en": "Taught approximately 300 undergraduate students in computing disciplines, delivering advanced courses bridging theory and practical software engineering with hands-on laboratories and interactive activities."
+      }
+    },
+    {
+      "id": "ach-mentorship",
+      "metric": {
+        "ar": "أكثر من 15 مشروعًا تطبيقيًا",
+        "en": "15+ Applied Student Projects"
+      },
+      "title": {
+        "ar": "الإشراف والتوجيه الهندسي",
+        "en": "Engineering Supervision & Technical Mentorship"
+      },
+      "description": {
+        "ar": "الإشراف التقني والأكاديمي على أكثر من 15 مشروعًا طلابيًا تطبيقيًا، وتوجيه الفرق في تحليل المشكلات وتحديد المتطلبات واختيار التقنيات وتصميم الحلول ومراجعة مراحل التنفيذ والاختبار والتوثيق.",
+        "en": "Provided academic and technical supervision for 15+ applied student projects, mentoring teams from problem analysis and requirements through architecture, implementation review, testing and documentation."
+      }
+    },
+    {
+      "id": "ach-summer",
+      "metric": {
+        "ar": "أكثر من 700 طالب وطالبة",
+        "en": "700+ Program Participants"
+      },
+      "title": {
+        "ar": "القيادة والإدارة الأكاديمية",
+        "en": "Academic Leadership & Operations Management"
+      },
+      "description": {
+        "ar": "المشاركة في قيادة وإدارة البرنامج الصيفي بكلية الهندسة والحاسوب، والإشراف على الجدولة وتنظيم المجموعات وتنسيق الموارد ومتابعة سير العملية التدريبية لأكثر من 700 طالب وطالبة بكفاءة تشغيلية عالية.",
+        "en": "Contributed to leading and managing the summer training program at the Faculty of Engineering and Computing, overseeing scheduling, cohort allocation, and resource coordination for 700+ students."
+      }
+    },
+    {
+      "id": "ach-training",
+      "metric": {
+        "ar": "نحو 100 متدرب · 4 مجموعات",
+        "en": "~100 Trainees · 4 Cohorts"
+      },
+      "title": {
+        "ar": "التدريب التقني المباشر",
+        "en": "Direct Technical Training"
+      },
+      "description": {
+        "ar": "تدريب نحو 100 متدرب ضمن أربع مجموعات تدريبية في تطوير تطبيقات الويب المتكاملة والبرمجة باستخدام Python، وإعداد التمارين والمشاريع العملية وتنمية مهارات التحليل والتصميم والتنفيذ البرمجي.",
+        "en": "Directly trained ~100 participants across four cohorts in full-stack web development and Python programming through applied exercises and practical engineering projects."
+      }
+    },
+    {
+      "id": "ach-magazine",
+      "metric": {
+        "ar": "فريق من 12 عضوًا · الإصدار 5",
+        "en": "12-Member Team · 5th Edition"
+      },
+      "title": {
+        "ar": "القيادة التحريرية والإنتاج الرقمي",
+        "en": "Editorial Leadership & Digital Production"
+      },
+      "description": {
+        "ar": "تأسيس ورئاسة تحرير الإصدار الخامس من مجلة المصفوفة الرقمية، وتشكيل وقيادة فريق متعدد التخصصات مكوّن من 12 عضوًا، وإدارة عمليات التخطيط والتحرير والتصميم والإنتاج الرقمي ومراجعة الجودة.",
+        "en": "Established and led the fifth edition of Digital Matrix Magazine as Editor-in-Chief, managing a 12-member multidisciplinary team across editorial planning, design, digital production and quality review."
+      }
+    },
+    {
+      "id": "ach-recognition",
+      "metric": {
+        "ar": "شهادات خبرة وتقدير رسمية",
+        "en": "Official University Recognition"
+      },
+      "title": {
+        "ar": "التقدير المؤسسي",
+        "en": "Institutional Recognition"
+      },
+      "description": {
+        "ar": "الحصول على شهادات خبرة وتقدير من إدارة جامعة الحكمة نظير المساهمات الأكاديمية والتدريبية والإشرافية والتنظيمية.",
+        "en": "Received certificates of professional experience and appreciation from Al-Hikma University recognizing academic, instructional, supervisory, training and organizational contributions."
+      }
+    }
+  ],
+  "competencies": [
+    {
+      "index": "01",
+      "icon": "systems",
+      "title": {
+        "ar": "هندسة البرمجيات وتحليل وتصميم النظم",
+        "en": "Software Engineering & Systems Analysis"
+      },
+      "description": {
+        "ar": "إدارة دورة حياة تطوير البرمجيات، وتحليل الأنظمة القائمة والمقترحة، وهندسة المتطلبات الوظيفية وغير الوظيفية وتتبعها، ونمذجة العمليات والبيانات، وتصميم المعماريات البرمجية، وإعادة هندسة الأنظمة، وإعداد المواصفات الفنية ودراسات الجدوى وخطط التنفيذ.",
+        "en": "SDLC management, existing and proposed systems analysis, functional and non-functional requirements engineering and traceability, business process and data modeling, software architecture, re-engineering, specifications and feasibility studies."
+      },
+      "highlights": {
+        "ar": [
+          "SDLC",
+          "هندسة المتطلبات",
+          "المعماريات البرمجية"
+        ],
+        "en": [
+          "SDLC",
+          "Requirements Eng.",
+          "Architecture"
+        ]
+      }
+    },
+    {
+      "index": "02",
+      "icon": "erp",
+      "title": {
+        "ar": "هندسة الأنظمة المؤسسية وحلول الأعمال",
+        "en": "Enterprise Systems & Business Solutions"
+      },
+      "description": {
+        "ar": "تحليل وتصميم أنظمة تخطيط موارد المؤسسات، والأنظمة المالية والمحاسبية والتجارية والأكاديمية، والأسواق الإلكترونية متعددة التجار، وأنظمة إدارة الخدمات والموارد، ونمذجة العمليات التشغيلية والمعاملات المالية وسلاسل الإجراءات والصلاحيات.",
+        "en": "Analysis and design of ERP, financial, accounting, commercial, academic, and multi-vendor marketplace platforms, modeling operational workflows, financial transactions, business rules and authorization structures."
+      },
+      "highlights": {
+        "ar": [
+          "ERP والمالية",
+          "أسواق متعددة التجار",
+          "قواعد الأعمال"
+        ],
+        "en": [
+          "ERP & Finance",
+          "Multi-Vendor",
+          "Business Rules"
+        ]
+      }
+    },
+    {
+      "index": "03",
+      "icon": "fullstack",
+      "title": {
+        "ar": "تطوير التطبيقات المتكاملة ومتعددة المنصات",
+        "en": "Full-Stack & Cross-Platform Development"
+      },
+      "description": {
+        "ar": "تصميم وتطوير تطبيقات الويب والهاتف وسطح المكتب، وتطوير الواجهات الأمامية والخلفية، وبناء منطق الأعمال، وتطبيق معمارية الطبقات والتصميم المعياري، وتصميم تطبيقات الويب التقدمية والواجهات المتجاوبة متعددة اللغات.",
+        "en": "Web, mobile and desktop application development, frontend and backend engineering, layered and modular architecture, progressive web apps, and responsive multilingual interfaces."
+      },
+      "highlights": {
+        "ar": [
+          "ويب / هاتف / سطح مكتب",
+          "PWA",
+          "معمارية معيارية"
+        ],
+        "en": [
+          "Web / Mobile / Desktop",
+          "PWA",
+          "Modular Arch"
+        ]
+      }
+    },
+    {
+      "index": "04",
+      "icon": "database",
+      "title": {
+        "ar": "هندسة قواعد البيانات والأنظمة الموزعة",
+        "en": "Database Engineering & Distributed Systems"
+      },
+      "description": {
+        "ar": "نمذجة قواعد البيانات العلائقية وتصميم الجداول والعلاقات والقيود والفهارس، وإدارة المعاملات وسلامة البيانات، وتصميم حلول العمل دون اتصال والمزامنة التزايدية والموزعة، وتتبع التغييرات ومنع تكرار أثر العمليات وإدارة التزامن والتعارضات.",
+        "en": "Relational database modeling, transactions and data integrity, offline-first architectures, incremental distributed synchronization, change tracking, idempotency, concurrency and conflict resolution."
+      },
+      "highlights": {
+        "ar": [
+          "Offline-First",
+          "المزامنة وCDC",
+          "سلامة المعاملات"
+        ],
+        "en": [
+          "Offline-First",
+          "CDC & Sync",
+          "Transactions"
+        ]
+      }
+    },
+    {
+      "index": "05",
+      "icon": "ai",
+      "title": {
+        "ar": "هندسة الذكاء الاصطناعي والمعرفة والبيانات",
+        "en": "AI, Knowledge & Data Engineering"
+      },
+      "description": {
+        "ar": "تصميم التطبيقات المعتمدة على النماذج اللغوية والذكاء الاصطناعي التوليدي، وهندسة السياق والذاكرة المعرفية واسترجاع المعرفة والبحث الدلالي والهجين، وتصميم مسارات جمع البيانات ومعالجتها وتدقيقها وتحليلها وتهيئتها لتطبيقات التعلم الآلي.",
+        "en": "Generative AI and LLM applications, context engineering, cognitive memory, semantic and hybrid knowledge retrieval, and data ingestion, validation and analysis pipelines for machine learning."
+      },
+      "highlights": {
+        "ar": [
+          "LLMs & RAG",
+          "هندسة السياق",
+          "مسارات البيانات"
+        ],
+        "en": [
+          "LLMs & RAG",
+          "Context Eng.",
+          "Data Pipelines"
+        ]
+      }
+    },
+    {
+      "index": "06",
+      "icon": "algorithm",
+      "title": {
+        "ar": "هندسة الخوارزميات والتحسين الرياضي",
+        "en": "Algorithms & Mathematical Optimization"
+      },
+      "description": {
+        "ar": "تحليل المشكلات الحسابية ونمذجتها، وتصميم الخوارزميات وهياكل البيانات، والبرمجة بالقيود، والتحسين الرياضي وتخصيص الموارد، ومعالجة التعارضات وتحسين كفاءة الحلول وفق القيود والأهداف التشغيلية.",
+        "en": "Computational modeling, algorithm and data structure design, constraint programming, mathematical optimization, resource allocation and operational conflict resolution."
+      },
+      "highlights": {
+        "ar": [
+          "CP-SAT",
+          "البرمجة بالقيود",
+          "تخصيص الموارد"
+        ],
+        "en": [
+          "CP-SAT",
+          "Constraint Prog.",
+          "Optimization"
+        ]
+      }
+    },
+    {
+      "index": "07",
+      "icon": "security",
+      "title": {
+        "ar": "الأمن البرمجي وتكامل الأنظمة",
+        "en": "Application Security & Systems Integration"
+      },
+      "description": {
+        "ar": "تصميم آليات المصادقة والتفويض وإدارة الأدوار والصلاحيات، وعزل البيانات بين المؤسسات والمستخدمين، وتحديد متطلبات حماية البيانات والتخزين الآمن وسجلات التدقيق، وتصميم التكامل بين التطبيقات والخدمات وقواعد البيانات وواجهات البرمجة.",
+        "en": "Authentication, RBAC authorization, tenant data isolation, secure storage, audit logging, and API/real-time integration across applications, services and databases."
+      },
+      "highlights": {
+        "ar": [
+          "RBAC وعزل البيانات",
+          "التكامل وAPIs",
+          "سجلات التدقيق"
+        ],
+        "en": [
+          "RBAC & Isolation",
+          "APIs & Sync",
+          "Audit Logs"
+        ]
+      }
+    },
+    {
+      "index": "08",
+      "icon": "devops",
+      "title": {
+        "ar": "البنية التحتية والأتمتة وضمان الجودة",
+        "en": "Infrastructure, Automation & Quality Assurance"
+      },
+      "description": {
+        "ar": "تخطيط بيئات التشغيل المحلية والسحابية والهجينة، وإدارة المستودعات والإصدارات، وأتمتة عمليات البناء والاختبار والنشر، ومتابعة الأداء وتشخيص المشكلات، وتصميم آليات النسخ الاحتياطي والاستعادة واستمرارية التشغيل والتعافي من الأعطال.",
+        "en": "Local, cloud and hybrid deployment planning, repository and release management, CI/CD automation, testing, diagnostics, backup/recovery and operational continuity."
+      },
+      "highlights": {
+        "ar": [
+          "CI/CD",
+          "ضمان الجودة",
+          "التعافي والنسخ الاحتياطي"
+        ],
+        "en": [
+          "CI/CD",
+          "QA Testing",
+          "Backup & DR"
+        ]
+      }
+    },
+    {
+      "index": "09",
+      "icon": "ux",
+      "title": {
+        "ar": "هندسة المنتجات الرقمية وتجربة المستخدم",
+        "en": "Digital Product Engineering & UX"
+      },
+      "description": {
+        "ar": "تحليل احتياجات المستخدمين وتصميم رحلات الاستخدام والنماذج الأولية والتفاعلية، وتحديد سلوك الواجهات والحالات الاستثنائية، وتطوير أنظمة التصميم والواجهات المتجاوبة، وتحقيق التكامل بين المتطلبات التشغيلية وتجربة المستخدم والهوية البصرية.",
+        "en": "User journey mapping, interactive prototyping, interface state specification, design systems, responsive multilingual interfaces and alignment with business goals."
+      },
+      "highlights": {
+        "ar": [
+          "أنظمة التصميم",
+          "نماذج تفاعلية",
+          "RTL / LTR"
+        ],
+        "en": [
+          "Design Systems",
+          "Prototyping",
+          "RTL / LTR"
+        ]
+      }
+    },
+    {
+      "index": "10",
+      "icon": "agentic",
+      "title": {
+        "ar": "التطوير المعزّز بالذكاء الاصطناعي",
+        "en": "AI-Assisted Software Engineering"
+      },
+      "description": {
+        "ar": "توظيف وكلاء البرمجة في تنفيذ المواصفات والتصاميم الهندسية، وتقسيم عمليات التطوير إلى مهام مترابطة، وإدارة السياق والتعليمات التقنية، وتوجيه التنفيذ التكراري ومراجعة الشيفرة والمخرجات، والتحقق من المتطلبات الوظيفية وجودة الحلول الناتجة.",
+        "en": "Integrating AI coding agents into specification-driven workflows, task decomposition, technical context management, iterative review, functional validation and acceptance testing."
+      },
+      "highlights": {
+        "ar": [
+          "وكلاء البرمجة",
+          "SDD",
+          "مراجعة وتحقق"
+        ],
+        "en": [
+          "Coding Agents",
+          "SDD",
+          "Validation"
+        ]
+      }
+    },
+    {
+      "index": "11",
+      "icon": "leadership",
+      "title": {
+        "ar": "القيادة التقنية والتدريب الأكاديمي",
+        "en": "Technical Leadership & Academic Training"
+      },
+      "description": {
+        "ar": "التخطيط للمشاريع وتوجيه فرق التطوير وتوزيع المسؤوليات ومراجعة المخرجات الهندسية، والتدريس الجامعي وإعداد المحتوى والمختبرات التطبيقية، وتصميم البرامج التدريبية وتدريب المستخدمين والإشراف الأكاديمي والتقني على المشاريع.",
+        "en": "Project planning, team coordination, engineering deliverable reviews, university instruction, curriculum and lab design, technical training and academic project supervision."
+      },
+      "highlights": {
+        "ar": [
+          "قيادة الفرق",
+          "التدريس الجامعي",
+          "الإشراف التقني"
+        ],
+        "en": [
+          "Team Lead",
+          "Instruction",
+          "Supervision"
+        ]
+      }
+    }
+  ],
+  "methodologies": [
+    {
+      "title": {
+        "ar": "إدارة دورة حياة تطوير البرمجيات",
+        "en": "Software Development Life Cycle Management"
+      },
+      "description": {
+        "ar": "اتباع منهجية تبدأ بدراسة المشكلة وفهم البيئة التشغيلية وأصحاب المصلحة، ثم تحليل المتطلبات وتحديد نطاق النظام وتصميم المعمارية ونماذج البيانات، وتخطيط التنفيذ ومراجعة المخرجات والاختبار والنشر والتحسين المستمر.",
+        "en": "Structured approach from problem investigation and stakeholder analysis through requirements, scoping, architecture, data design, deliverable reviews, testing, deployment and continuous improvement."
+      }
+    },
+    {
+      "title": {
+        "ar": "التطوير الموجّه بالمواصفات",
+        "en": "Specification-Driven Development"
+      },
+      "description": {
+        "ar": "إعداد المواصفات الهندسية والتصاميم الأولية ومخططات العمليات وقواعد الأعمال وحالات الاستخدام قبل التنفيذ، وتقسيم المتطلبات إلى وحدات ومهام قابلة للتطوير والاختبار، مع المحافظة على الترابط بين التصميم والتنفيذ والمخرجات.",
+        "en": "Preparing technical specifications, workflow diagrams, business rules and use cases prior to implementation, decomposing requirements into testable tasks with end-to-end traceability."
+      }
+    },
+    {
+      "title": {
+        "ar": "التطوير المعزّز بالذكاء الاصطناعي",
+        "en": "AI-Assisted & Agentic Development"
+      },
+      "description": {
+        "ar": "الاستفادة من وكلاء الذكاء الاصطناعي وأدوات البرمجة التوليدية في تحويل التصاميم والمواصفات إلى شيفرة برمجية، وتحديد المتطلبات والقرارات التصميمية، وإدارة السياق وتوجيه الوكلاء ومراجعة النتائج وتقييم توافقها مع معايير القبول.",
+        "en": "Directing AI coding agents to translate engineering designs into code while owning requirements, design decisions, context management, code review and acceptance verification."
+      }
+    },
+    {
+      "title": {
+        "ar": "إدارة الجودة والتحقق من المتطلبات",
+        "en": "Quality Assurance & Requirements Validation"
+      },
+      "description": {
+        "ar": "تصميم سيناريوهات الاختبار والتحقق من الوظائف الأساسية والحالات الاستثنائية، ومتابعة اختبارات التكامل والواجهات وقواعد البيانات والأداء، وتحليل المشكلات وإدارة التعديلات ومراجعة الإصدارات.",
+        "en": "Designing functional and edge-case test scenarios, coordinating integration, UI, database and performance testing, defect investigation, change management and release reviews."
+      }
+    },
+    {
+      "title": {
+        "ar": "الأمن والاستمرارية والاستدامة التقنية",
+        "en": "Security, Continuity & Technical Sustainability"
+      },
+      "description": {
+        "ar": "مراعاة متطلبات الأمن وسلامة البيانات والخصوصية منذ مراحل التصميم، وتحديد احتياجات النسخ الاحتياطي والتعافي من الأعطال، وتصميم حلول تراعي استمرارية التشغيل ومحدودية الموارد وإمكانات الصيانة والتوسع مستقبلًا.",
+        "en": "Embedding security, data integrity, privacy, backup/disaster recovery and resource-conscious maintainability from the earliest design phases."
+      }
+    },
+    {
+      "title": {
+        "ar": "البحث والتوثيق الهندسي",
+        "en": "Engineering Research & Technical Documentation"
+      },
+      "description": {
+        "ar": "إعداد الوثائق المعمارية والمواصفات الفنية ودراسات الجدوى والتقارير التحليلية والمقارنات التقنية، ودراسة البدائل واختبار النماذج التجريبية وتوثيق القرارات والمحددات والمخاطر والنتائج.",
+        "en": "Producing architectural documentation, technical specifications, feasibility studies, comparative evaluations and decision/risk records."
+      }
+    }
+  ],
+  "researchInterests": {
+    "ar": [
+      "الذكاء الاصطناعي التوليدي وتكامل النماذج اللغوية ومتعددة الوسائط",
+      "هندسة المعرفة والذاكرة المعرفية والبحث الدلالي واسترجاع المعلومات",
+      "وكلاء الذكاء الاصطناعي وتطبيقاتهم في هندسة البرمجيات وأتمتة العمليات",
+      "البرمجة بالقيود والتحسين الرياضي والجدولة وتخصيص الموارد",
+      "هندسة البيانات ومعالجة مجموعات البيانات الكبيرة والتحليل الإحصائي",
+      "الأنظمة الموزعة والمزامنة والعمل دون اتصال واتساق البيانات",
+      "الأنظمة المؤسسية والتجارية والمالية وإعادة هندسة العمليات",
+      "الذكاء الصوتي ومعالجة الإشارات والتفاعل بين الإنسان والحاسوب",
+      "الروبوتات والأنظمة المضمّنة وإنترنت الأشياء والذكاء الاصطناعي المادي",
+      "تطبيقات الذكاء الاصطناعي الدفاعية وتحليل البيانات الأمنية",
+      "تقنيات التعليم الرقمي وأنظمة إدارة التعلم والتدريب التفاعلي"
+    ],
+    "en": [
+      "Generative AI & multimodal large language model integration",
+      "Knowledge engineering, cognitive memory & semantic/hybrid retrieval",
+      "AI agents in software engineering & business process automation",
+      "Constraint programming, mathematical optimization & resource allocation",
+      "Data engineering, large-scale data processing & statistical analysis",
+      "Distributed systems, offline-first architectures & data consistency",
+      "Enterprise, commercial & financial systems & process re-engineering",
+      "Voice intelligence, digital signal processing & human-computer interaction",
+      "Robotics, embedded systems, IoT & physical AI",
+      "Defensive AI applications & cybersecurity data analysis",
+      "Educational technology, LMS & interactive technical training"
+    ]
+  },
+  "experience": [
+    {
+      "group": "professional",
+      "role": {
+        "ar": "مهندس برمجيات ومحلل ومصمم نظم",
+        "en": "Software Engineer & Systems Analyst"
+      },
+      "organization": {
+        "ar": "تطوير البرمجيات والاستشارات التقنية المستقلة",
+        "en": "Independent Software Development & Technical Consulting"
+      },
+      "location": {
+        "ar": "تعز، اليمن",
+        "en": "Taiz, Yemen"
+      },
+      "period": {
+        "ar": "مايو 2025 – حتى الآن",
+        "en": "May 2025 – Present"
+      },
+      "bullets": {
+        "ar": [
+          "تحليل احتياجات العملاء والعمليات المؤسسية والتجارية والمالية، وتحويلها إلى متطلبات وظيفية وغير وظيفية ومواصفات هندسية قابلة للتنفيذ والاختبار.",
+          "دراسة الأنظمة القائمة وتحليل أوجه القصور والفرص التشغيلية، وإعداد التصورات الفنية ودراسات الجدوى والمقارنات التقنية وخطط التطوير.",
+          "تصميم المعماريات البرمجية وتحديد مكونات الأنظمة والعلاقات بينها، واختيار التقنيات المناسبة وفق طبيعة المتطلبات والموارد وبيئات التشغيل المتاحة.",
+          "تصميم وتطوير تطبيقات الويب والهاتف وسطح المكتب، والأنظمة المؤسسية والمالية والتجارية والأكاديمية متعددة المستخدمين والأدوار والفروع.",
+          "تصميم قواعد البيانات ونماذج العلاقات ومنطق المعاملات وقواعد الأعمال وآليات إدارة الصلاحيات وسلامة البيانات.",
+          "تصميم مسارات العمليات المالية والمحاسبية والحجوزات والعقود والمبيعات والمشتريات والمخزون والمدفوعات والتسويات والتقارير.",
+          "تصميم واجهات المستخدم وتجربة الاستخدام والنماذج التفاعلية، وتحديد حالات النظام وسيناريوهات التشغيل والتعامل مع الأخطاء والاستثناءات.",
+          "تصميم التكامل بين التطبيقات والخدمات الخارجية وقواعد البيانات باستخدام واجهات البرمجة وآليات تبادل البيانات والاتصال الفوري.",
+          "تصميم حلول التشغيل المحلي والسحابي والهجين والعمل دون اتصال، ومتابعة تنفيذ آليات المزامنة والتعامل مع التعارضات واستعادة البيانات.",
+          "توظيف أدوات التطوير التقليدية ووكلاء الذكاء الاصطناعي في تنفيذ التصاميم والمواصفات الهندسية، وتوجيه عمليات توليد الشيفرة وتحسينها ومراجعتها.",
+          "متابعة عمليات البناء والاختبار وضمان الجودة وإدارة الإصدارات وتجهيز حزم التثبيت والتوزيع والنشر.",
+          "تحليل الأنظمة المرجعية وإعادة هندسة عملياتها ونماذج بياناتها، وإعداد الوثائق الفنية وأدلة الاستخدام والتقارير الهندسية.",
+          "تقديم الاستشارات التقنية ودعم التطبيقات وتشخيص المشكلات وتدريب المستخدمين على إدارة الأنظمة وتشغيلها."
+        ],
+        "en": [
+          "Analyze client requirements and organizational, commercial and financial processes, translating business needs into functional and non-functional requirements and testable engineering specifications.",
+          "Evaluate existing systems, identify operational limitations and improvement opportunities, and prepare technical proposals, feasibility studies, technology comparisons and development plans.",
+          "Design software architectures, define system components and dependencies, and evaluate technology choices according to business requirements, available resources and deployment environments.",
+          "Design and develop web, mobile and desktop applications, including enterprise, financial, commercial and academic systems supporting multiple users, roles and organizational branches.",
+          "Design database schemas, relational models, transaction workflows, business rules, authorization mechanisms and data integrity requirements.",
+          "Model financial and accounting operations, bookings, contracts, sales, procurement, inventory, payments, settlements and reporting workflows.",
+          "Design user interfaces, user experiences and interactive prototypes, defining application states, operational scenarios, validation rules and exception handling.",
+          "Design integrations between applications, external services and databases through APIs, structured data exchange and real-time communication mechanisms.",
+          "Design local, cloud and hybrid operating environments, including offline functionality, data synchronization, conflict management and recovery workflows.",
+          "Combine conventional development tools with AI coding agents to implement technical specifications and engineering designs, directing code generation, refinement, review and validation.",
+          "Coordinate software builds, testing, quality assurance, version management and the preparation of installation and distribution packages.",
+          "Analyze reference systems and redesign their workflows and data models, producing technical documentation, user guides and engineering reports.",
+          "Provide technical consulting, application support, troubleshooting and end-user training."
+        ]
+      }
+    },
+    {
+      "group": "professional",
+      "role": {
+        "ar": "مطور مواقع ويب ومستشار تقني",
+        "en": "Freelance Web Developer & Technical Consultant"
+      },
+      "organization": {
+        "ar": "عمل حر أثناء الدراسة الجامعية",
+        "en": "Self-Employed During Undergraduate Studies"
+      },
+      "location": {
+        "ar": "تعز، اليمن",
+        "en": "Taiz, Yemen"
+      },
+      "period": {
+        "ar": "2023 – أبريل 2025",
+        "en": "2023 – April 2025"
+      },
+      "bullets": {
+        "ar": [
+          "تحليل احتياجات المشاريع الصغيرة والأنشطة التجارية وتحديد الحلول الرقمية المناسبة لطبيعة أعمالها.",
+          "تصميم وتطوير مواقع الأعمال والواجهات المخصّصة باستخدام تقنيات الويب ومنصات إدارة المحتوى.",
+          "تطوير مواقع WordPress وتخصيص القوالب والصفحات وإدارة الإضافات والمحتوى والوظائف التشغيلية.",
+          "تصميم واجهات متجاوبة تراعي اختلاف أحجام الشاشات وتجربة المستخدم ومتطلبات الهوية البصرية.",
+          "إعداد بيئات الاستضافة وإدارة ملفات المواقع وقواعد البيانات ومتابعة التشغيل والصيانة.",
+          "تقديم الاستشارات الأولية والدعم الفني وتدريب العملاء على إدارة مواقعهم ومحتواهم الرقمي."
+        ],
+        "en": [
+          "Analyzed the requirements of small businesses and commercial activities and identified digital solutions aligned with their operational needs.",
+          "Designed and developed business websites and customized web interfaces using standard web technologies and content management systems.",
+          "Developed WordPress websites, customized themes and page layouts, and managed plugins, content and operational functionality.",
+          "Designed responsive interfaces considering different screen sizes, usability requirements and visual identity.",
+          "Configured hosting environments, managed website files and databases, and supported website operation and maintenance.",
+          "Provided initial technical consulting, troubleshooting and client training in website and digital content management."
+        ]
+      }
+    },
+    {
+      "group": "academic",
+      "role": {
+        "ar": "معيد ومحاضر في تقنية المعلومات ونظم المعلومات",
+        "en": "Teaching Assistant & Lecturer in IT & Information Systems"
+      },
+      "organization": {
+        "ar": "جامعة الحكمة – فرع الحوبان",
+        "en": "Al-Hikma University – Al-Hawban Branch"
+      },
+      "location": {
+        "ar": "اليمن",
+        "en": "Yemen"
+      },
+      "period": {
+        "ar": "2025 – 2026",
+        "en": "2025 – 2026"
+      },
+      "summary": {
+        "ar": "تدريس المقررات التخصصية لطلاب المستويين الثالث والرابع في قسمي تقنية المعلومات ونظم المعلومات، والمشاركة في تطوير الجانب التطبيقي للمقررات والإشراف على المشاريع وتنمية المهارات الهندسية والبرمجية لدى الطلاب.",
+        "en": "Teach specialized undergraduate courses to third- and fourth-year students in Information Technology and Information Systems, contributing to practical curriculum development, project supervision and engineering capability building."
+      },
+      "courses": [
+        {
+          "name": {
+            "ar": "الذكاء الاصطناعي",
+            "en": "Artificial Intelligence"
+          },
+          "desc": {
+            "ar": "المفاهيم والخوارزميات الأساسية، وتمثيل المعرفة والاستدلال والأنظمة الخبيرة والتطبيقات البرمجية باستخدام Python.",
+            "en": "Fundamental AI concepts and algorithms, knowledge representation, inference, expert systems and Python applications."
+          }
+        },
+        {
+          "name": {
+            "ar": "إنترنت الأشياء",
+            "en": "Internet of Things"
+          },
+          "desc": {
+            "ar": "المتحكمات الدقيقة والحساسات والمشغلات، وآليات الاتصال وتبادل البيانات والتكامل بين المكونات المادية والبرمجية.",
+            "en": "Microcontrollers, sensors, actuators, communication mechanisms, data exchange and hardware-software integration."
+          }
+        },
+        {
+          "name": {
+            "ar": "البرمجة التكاملية",
+            "en": "Integrative Programming"
+          },
+          "desc": {
+            "ar": "معمارية الطبقات، وفصل المسؤوليات البرمجية، وتكامل الأنظمة والخدمات، وتصميم واستهلاك واجهات البرمجة وتبادل البيانات بين التطبيقات.",
+            "en": "Layered architecture, separation of concerns, application/service integration, API design and inter-system data exchange."
+          }
+        },
+        {
+          "name": {
+            "ar": "إدارة قواعد البيانات",
+            "en": "Database Management"
+          },
+          "desc": {
+            "ar": "تصميم قواعد البيانات العلائقية وإدارتها، والاستعلامات والعلاقات والقيود والمعاملات وإدارة المستخدمين والصلاحيات.",
+            "en": "Relational database design and administration, SQL queries, constraints, transactions, users and permissions."
+          }
+        },
+        {
+          "name": {
+            "ar": "تطوير تطبيقات الويب",
+            "en": "Web Application Development"
+          },
+          "desc": {
+            "ar": "تصميم الواجهات وتطوير التطبيقات المتكاملة وربطها بقواعد البيانات وبناء منطق الأعمال والتعامل مع طلبات المستخدمين.",
+            "en": "Interface design, full-stack application development, database integration, business logic and request processing."
+          }
+        }
+      ],
+      "bullets": {
+        "ar": [
+          "إعداد وتطوير المحتوى العلمي والمحاضرات والمختبرات والتمارين والاختبارات والمشاريع التطبيقية.",
+          "تصميم أنشطة تعليمية تربط المعرفة النظرية بالممارسات الهندسية والتطبيقات البرمجية الفعلية.",
+          "توظيف المنصات التعليمية الرقمية والعروض التفاعلية والأدوات البرمجية في تطوير تجربة التعلم.",
+          "الإشراف على المشاريع الطلابية وتوجيه الفرق في تحليل المشكلات وهندسة المتطلبات ونمذجة الأنظمة.",
+          "مراجعة التصاميم المعمارية وقواعد البيانات والواجهات والاختيارات التقنية وتقديم التوصيات التحسينية.",
+          "متابعة مراحل التنفيذ وتقييم المخرجات والوثائق الفنية والعروض النهائية.",
+          "تنمية مهارات التفكير التحليلي وحل المشكلات والعمل الجماعي والبحث والتعلم الذاتي لدى الطلاب."
+        ],
+        "en": [
+          "Develop academic content, lectures, practical laboratories, exercises, assessments and applied programming assignments.",
+          "Design educational activities connecting theoretical knowledge with engineering practices and real-world software applications.",
+          "Integrate digital learning platforms, interactive presentations and software tools into teaching and laboratory activities.",
+          "Supervise student projects and guide teams through problem analysis, requirements engineering and systems modeling.",
+          "Review software architectures, database designs, user interfaces and technology selections, providing technical recommendations.",
+          "Monitor implementation progress and evaluate technical deliverables, documentation and final presentations.",
+          "Develop students’ analytical thinking, problem-solving, teamwork, research and independent learning capabilities."
+        ]
+      }
+    },
+    {
+      "group": "academic",
+      "role": {
+        "ar": "محاضر ومدرب تقنيات الويب والتصميم الرقمي",
+        "en": "Web Technologies & Digital Design Instructor"
+      },
+      "organization": {
+        "ar": "معهد سماء تعز",
+        "en": "Sama Taiz Institute"
+      },
+      "location": {
+        "ar": "اليمن",
+        "en": "Yemen"
+      },
+      "period": {
+        "ar": "نوفمبر 2025 – يناير 2026",
+        "en": "November 2025 – January 2026"
+      },
+      "bullets": {
+        "ar": [
+          "تدريس المقررات التقنية لطلاب تخصص تصميم الملتيميديا.",
+          "التدريب على تصميم المواقع وتطويرها وإدارة محتواها باستخدام WordPress وHTML5 وCSS3.",
+          "تدريس الرسم بالحاسوب والتصميم المتجهي وإنتاج العناصر البصرية باستخدام Adobe Illustrator.",
+          "تدريب الطلاب على توظيف مبادئ التصميم الرقمي في بناء واجهات المواقع والمنتجات التفاعلية.",
+          "إعداد المحتوى التدريبي والأنشطة والتمارين والمشاريع التطبيقية.",
+          "متابعة تقدم المتدربين وتقييم أعمالهم وتقديم التوجيه الفني لتحسين جودة المخرجات."
+        ],
+        "en": [
+          "Delivered technical courses to students specializing in multimedia design.",
+          "Trained students in website design, development and content management using WordPress, HTML5 and CSS3.",
+          "Taught computer graphics, vector illustration and digital visual asset production using Adobe Illustrator.",
+          "Guided students in applying digital design principles to website interfaces and interactive digital products.",
+          "Developed training materials, practical activities, exercises and project-based assignments.",
+          "Monitored student progress, evaluated deliverables and provided technical feedback to improve output quality."
+        ]
+      }
+    }
+  ],
+  "leadership": [
+    {
+      "role": {
+        "ar": "نائب مشرف البرنامج الصيفي ومنسق التدريب التقني",
+        "en": "Deputy Summer Program Supervisor & Technical Training Coordinator"
+      },
+      "organization": {
+        "ar": "كلية الهندسة والحاسوب – جامعة الحكمة",
+        "en": "Faculty of Engineering and Computing – Al-Hikma University"
+      },
+      "period": {
+        "ar": "صيف 2025",
+        "en": "Summer 2025"
+      },
+      "metrics": {
+        "ar": "700+ طالب وطالبة · 100 متدرب مباشر",
+        "en": "700+ Students · ~100 Direct Trainees"
+      },
+      "description": {
+        "ar": "المشاركة في الإدارة والتخطيط والتشغيل الأكاديمي لبرنامج تدريبي جامعي شمل أكثر من 700 طالب وطالبة، وقيادة إعداد الجداول وتنسيق القاعات والموارد، والتدريب المباشر لنحو 100 متدرب ضمن 4 مجموعات في تطوير الويب وPython، وتنظيم الحفل الختامي.",
+        "en": "Contributed to planning, scheduling, resource coordination and academic operations for a 700+ student summer training program, directly training ~100 participants across 4 cohorts in full-stack web development and Python."
+      }
+    },
+    {
+      "role": {
+        "ar": "مؤسس ورئيس تحرير مجلة المصفوفة الرقمية — الإصدار الخامس",
+        "en": "Founder & Editor-in-Chief — Digital Matrix Magazine (5th Edition)"
+      },
+      "organization": {
+        "ar": "جامعة الحكمة",
+        "en": "Al-Hikma University"
+      },
+      "period": {
+        "ar": "أكتوبر 2025",
+        "en": "October 2025"
+      },
+      "metrics": {
+        "ar": "فريق متعدد التخصصات · 12 طالبًا",
+        "en": "Multidisciplinary Team · 12 Students"
+      },
+      "description": {
+        "ar": "قيادة إعادة تطوير المجلة وصياغة رؤيتها وهيكلها التحريري وهويتها الرقمية، وتشكيل وقيادة فريق من 12 طالبًا لإدارة الإنتاج العلمي والتصميم والإخراج الرقمي ومراجعة الجودة والاتساق البصري والتحريري.",
+        "en": "Led the magazine’s redevelopment, editorial structure and digital identity, managing a 12-student team across technical articles, visual design, digital publishing and quality review."
+      }
+    },
+    {
+      "role": {
+        "ar": "القيادة والتوجيه الهندسي",
+        "en": "Technical Leadership & Engineering Mentorship"
+      },
+      "organization": {
+        "ar": "الفرق البرمجية والأكاديمية",
+        "en": "Software & Academic Engineering Teams"
+      },
+      "period": {
+        "ar": "مستمر",
+        "en": "Ongoing"
+      },
+      "metrics": {
+        "ar": "15+ مشروعًا · مراجعة معمارية شاملة",
+        "en": "15+ Projects · Architecture Reviews"
+      },
+      "description": {
+        "ar": "توجيه فرق العمل البرمجية والأكاديمية في تحليل المتطلبات واختيار المعماريات والتقنيات، وتخطيط مراحل التطوير وتوزيع المهام ومراجعة المخرجات والوثائق الفنية وتقييم قابلية التوسع والاستدامة.",
+        "en": "Guiding engineering and academic teams through requirements, architecture selection, planning, task allocation, deliverable reviews and scalability/sustainability evaluation."
+      }
+    }
+  ],
+  "education": {
+    "degree": {
+      "ar": "بكالوريوس تقنية المعلومات (BIT)",
+      "en": "Bachelor of Information Technology (BIT)"
+    },
+    "institution": {
+      "ar": "جامعة الحكمة – فرع الحوبان، الجمهورية اليمنية",
+      "en": "Al-Hikma University – Al-Hawban Branch, Republic of Yemen"
+    },
+    "period": {
+      "ar": "أبريل 2025",
+      "en": "April 2025"
+    },
+    "grade": {
+      "ar": "التقدير العام: جيد جدًا",
+      "en": "Overall Grade: Very Good"
+    },
+    "focus": {
+      "ar": "هندسة البرمجيات وتحليل وتصميم النظم · هندسة المتطلبات والمعماريات البرمجية · البرمجة كائنية التوجه · الذكاء الاصطناعي والأنظمة الخبيرة · هياكل البيانات وتصميم وتحليل الخوارزميات · قواعد البيانات المتقدمة · تطوير تطبيقات الويب وتكامل الأنظمة.",
+      "en": "Software Engineering & Systems Analysis · Requirements Engineering & Architecture · OOP & Application Development · AI & Expert Systems · Data Structures & Algorithms · Advanced Databases · Web Development & Systems Integration."
+    }
+  },
+  "certifications": [
+    {
+      "category": {
+        "ar": "هندسة البرمجيات والبرمجة",
+        "en": "Software Engineering & Programming"
+      },
+      "items": {
+        "ar": [
+          "البرمجة كائنية التوجه باستخدام C++",
+          "البرمجة باستخدام Python",
+          "تطوير التطبيقات باستخدام JavaScript"
+        ],
+        "en": [
+          "Object-Oriented Programming in C++",
+          "Python Programming",
+          "JavaScript Application Development"
+        ]
+      }
+    },
+    {
+      "category": {
+        "ar": "تحليل البيانات وقواعد البيانات",
+        "en": "Data Analysis & Databases"
+      },
+      "items": {
+        "ar": [
+          "تحليل البيانات باستخدام Python",
+          "تصميم وتطوير قواعد البيانات باستخدام MySQL"
+        ],
+        "en": [
+          "Data Analysis with Python",
+          "MySQL Database Design and Development"
+        ]
+      }
+    },
+    {
+      "category": {
+        "ar": "تطوير الويب وتطبيقات الهاتف",
+        "en": "Web & Mobile Development"
+      },
+      "items": {
+        "ar": [
+          "تطوير تطبيقات الويب الاحترافي",
+          "تصميم وتطوير مواقع الويب المتجاوبة",
+          "تصميم وتطوير المواقع باستخدام WordPress",
+          "تطوير تطبيقات الهاتف متعددة المنصات باستخدام Flutter"
+        ],
+        "en": [
+          "Professional Web Development",
+          "Responsive Web Design",
+          "WordPress Website Development",
+          "Cross-Platform Mobile Development with Flutter"
+        ]
+      }
+    },
+    {
+      "category": {
+        "ar": "الأمن السيبراني",
+        "en": "Cybersecurity"
+      },
+      "items": {
+        "ar": [
+          "أساسيات الأمن السيبراني واختبار الاختراق باستخدام Python"
+        ],
+        "en": [
+          "Cybersecurity and Penetration Testing Fundamentals with Python"
+        ]
+      }
+    },
+    {
+      "category": {
+        "ar": "الإدارة والأعمال الرقمية",
+        "en": "Business & Digital Management"
+      },
+      "items": {
+        "ar": [
+          "التسويق الرقمي",
+          "محاسبة الرواتب والأجور",
+          "إدارة الموارد البشرية باستخدام Microsoft Excel"
+        ],
+        "en": [
+          "Digital Marketing",
+          "Payroll Accounting",
+          "Human Resources Management Using Microsoft Excel"
+        ]
+      }
+    },
+    {
+      "category": {
+        "ar": "المهارات التقنية والمكتبية",
+        "en": "Digital & Technical Skills"
+      },
+      "items": {
+        "ar": [
+          "المهارات الرقمية من Microsoft",
+          "مقررات الرخصة الدولية لقيادة الحاسوب (ICDL)",
+          "أساسيات إدارة أنظمة Windows"
+        ],
+        "en": [
+          "Microsoft Digital Skills",
+          "International Computer Driving Licence (ICDL)",
+          "Windows Administration Fundamentals"
+        ]
+      }
+    }
+  ],
+  "certificationProviders": {
+    "ar": [
+      "Udemy",
+      "إدراك",
+      "Microsoft",
+      "معارف"
+    ],
+    "en": [
+      "Udemy",
+      "Edraak",
+      "Microsoft",
+      "Maaref"
+    ]
+  },
+  "awards": {
+    "ar": [
+      "الحصول على المركز الثالث ضمن مشاريع التخرج بجامعة الحكمة، مع توصية الجامعة بتبنّي النظام وتطويره.",
+      "المشاركة في الاختبار الميداني للحل الخوارزمي باستخدام بيانات كلية الصيدلة بجامعة صنعاء في أكتوبر 2025.",
+      "الحصول على شهادات خبرة وتقدير عن المساهمات الأكاديمية والتدريسية والتدريبية والتنظيمية بجامعة الحكمة.",
+      "تولّي مسؤوليات الإشراف الأكاديمي والتوجيه الهندسي للمشاريع الطلابية.",
+      "المشاركة في إدارة وتنظيم البرامج التدريبية والفعاليات الأكاديمية والإنتاج المعرفي والرقمي الجامعي."
+    ],
+    "en": [
+      "Awarded third place among graduation projects at Al-Hikma University, with a university recommendation for further development and adoption.",
+      "Participated in field validation of the algorithmic scheduling solution using data from the Faculty of Pharmacy at Sana’a University (October 2025).",
+      "Received certificates of experience and appreciation for academic, instructional, training and organizational contributions at Al-Hikma University.",
+      "Entrusted with academic supervision and engineering mentorship responsibilities for applied student projects.",
+      "Contributed to the management and organization of university training programs, academic events and digital knowledge production."
+    ]
+  },
+  "professionalCompetencies": {
+    "ar": [
+      "التفكير التحليلي والمنهجي وحل المشكلات المعقدة",
+      "تحليل احتياجات العملاء وفهم المتطلبات التشغيلية والمؤسسية",
+      "اتخاذ القرارات الهندسية والمفاضلة بين البدائل التقنية",
+      "التخطيط والتنظيم وإدارة الأولويات والموارد",
+      "القيادة التقنية وإدارة فرق العمل متعددة التخصصات",
+      "توزيع المسؤوليات ومتابعة التنفيذ وتقييم المخرجات",
+      "التواصل مع أصحاب المصلحة وعرض الحلول والمقترحات الفنية",
+      "التواصل التقني الفعّال عبر مستويات خبرة متفاوتة",
+      "تبسيط المفاهيم الهندسية وشرحها لجمهور متفاوت الخبرات",
+      "التدريس والتدريب والإرشاد الأكاديمي والتوجيه التقني",
+      "إعداد الوثائق والتقارير والعروض الفنية والأكاديمية",
+      "إدارة الوقت والعمل ضمن قيود الموارد والإمكانات المتاحة",
+      "البحث والتعلم المستمر واستيعاب التقنيات الحديثة",
+      "التكيّف مع التقنيات الناشئة ومتطلبات الأعمال المتطورة"
+    ],
+    "en": [
+      "Analytical and systematic thinking",
+      "Complex problem-solving",
+      "Business requirements analysis and operational needs assessment",
+      "Engineering decision-making and technology evaluation",
+      "Strategic planning, organization and resource management",
+      "Technical leadership and multidisciplinary team management",
+      "Task delegation, progress monitoring and deliverable assessment",
+      "Stakeholder communication and technical solution presentation",
+      "Technical communication across different levels of expertise",
+      "Teaching, technical training and academic mentorship",
+      "Technical documentation, reporting and presentations",
+      "Time management and effective delivery within resource constraints",
+      "Independent learning, applied research and continuous professional development",
+      "Adaptability to emerging technologies and evolving business requirements"
+    ]
+  },
+  "languages": [
+    {
+      "name": {
+        "ar": "اللغة العربية",
+        "en": "Arabic"
+      },
+      "badge": {
+        "ar": "اللغة الأم",
+        "en": "Native"
+      },
+      "level": {
+        "ar": "إجادة التواصل الشفهي والكتابي، وإعداد المحتوى الأكاديمي والوثائق والتقارير والمواصفات الفنية، وتقديم المحاضرات والعروض والتدريب التقني.",
+        "en": "Native proficiency in written and spoken Arabic, including academic content, technical documentation, engineering specifications, reports, presentations and instruction."
+      }
+    },
+    {
+      "name": {
+        "ar": "اللغة الإنجليزية",
+        "en": "English"
+      },
+      "badge": {
+        "ar": "متقدم تقنيًا · متوسط محادثة",
+        "en": "Advanced Technical · Intermediate Conv."
+      },
+      "level": {
+        "ar": "قراءة وفهم التوثيق البرمجي والمراجع التقنية والمواصفات الهندسية، والتعامل مع المصطلحات التخصصية في بيئات التطوير والبحث، مع مستوى متوسط في المحادثات العامة.",
+        "en": "Strong command of technical documentation, engineering specifications, programming references and specialized IT terminology in development and research, with intermediate conversational proficiency."
+      }
+    }
+  ],
+  "skillTiers": [
+    {
+      "tier": "01",
+      "id": "tier-programming",
+      "title": {
+        "ar": "أولًا — البرمجة وتطوير التطبيقات",
+        "en": "Tier 01 — Programming & Application Development"
+      },
+      "subtitle": {
+        "ar": "الأساس البرمجي وتطوير الويب والتطبيقات وقواعد البيانات",
+        "en": "Core Languages, Web/CMS, Software Engineering & Relational Databases"
+      },
+      "groups": [
+        {
+          "id": "languages-web",
+          "title": {
+            "ar": "لغات البرمجة وتقنيات الويب",
+            "en": "Programming Languages & Web Technologies"
+          },
+          "description": {
+            "ar": "لغات البرمجة الأساسية وتقنيات بناء الواجهات والأنظمة الخلفية.",
+            "en": "Core programming languages and standard web technologies."
+          },
+          "items": [
+            "Python",
+            "PHP",
+            "JavaScript",
+            "SQL",
+            "Java",
+            "C#",
+            "C++",
+            "Dart",
+            "HTML5",
+            "CSS3"
+          ]
+        },
+        {
+          "id": "web-cms",
+          "title": {
+            "ar": "تطوير المواقع وإدارة المحتوى",
+            "en": "Web Development & Content Management"
+          },
+          "description": {
+            "ar": "خبرة عملية متقدمة في تصميم وتطوير مواقع WordPress وتخصيص القوالب وإدارة الإضافات والمحتوى والاستضافة والتشغيل.",
+            "en": "Advanced practical experience in WordPress development, theme customization, plugin administration, responsive design and hosting operations."
+          },
+          "items": [
+            "WordPress",
+            "Theme Customization",
+            "Plugin Management",
+            "Responsive Web Design",
+            "Hosting & Operations"
+          ]
+        },
+        {
+          "id": "app-swe",
+          "title": {
+            "ar": "تطوير التطبيقات وهندسة البرمجيات",
+            "en": "Application Development & Software Engineering"
+          },
+          "description": {
+            "ar": "بناء التطبيقات بمعمارية الطبقات والتصميم المعياري وتكامل الخدمات وواجهات البرمجة.",
+            "en": "Layered and modular application engineering, cross-platform mobile and API/service integration."
+          },
+          "items": [
+            "OOP",
+            "Data Structures & Algorithms",
+            "Layered Architecture",
+            "Modular Design",
+            "Design Patterns",
+            "Flutter",
+            "TypeScript",
+            "Node.js",
+            "React"
+          ]
+        },
+        {
+          "id": "databases-core",
+          "title": {
+            "ar": "قواعد البيانات وإدارة البيانات",
+            "en": "Database Development & Data Management"
+          },
+          "description": {
+            "ar": "تصميم قواعد البيانات العلائقية ونمذجة العلاقات وإدارة المعاملات والقيود والاستعلامات.",
+            "en": "Relational schema design, relationship modeling, transaction management, constraints and SQL."
+          },
+          "items": [
+            "MySQL",
+            "MariaDB",
+            "SQLite",
+            "JSON",
+            "SQL Server",
+            "Oracle SQL"
+          ]
+        }
+      ]
+    },
+    {
+      "tier": "02",
+      "id": "tier-architecture",
+      "title": {
+        "ar": "ثانيًا — تحليل وتصميم النظم والمعماريات البرمجية",
+        "en": "Tier 02 — Systems Analysis, Design & Software Architecture"
+      },
+      "subtitle": {
+        "ar": "هندسة المتطلبات والنمذجة وإعادة هندسة العمليات ودراسات الجدوى",
+        "en": "Requirements Engineering, Process/Data Modeling & Architectural Blueprinting"
+      },
+      "practices": {
+        "ar": [
+          "هندسة المتطلبات الوظيفية وغير الوظيفية وتتبعها والتحقق منها",
+          "تحليل إجراءات العمل الحالية وتصميم الإجراءات المستقبلية",
+          "نمذجة حالات الاستخدام وتدفقات البيانات والعمليات والعلاقات بين الكيانات",
+          "تصميم المعماريات البرمجية متعددة الطبقات والمكونات والوحدات",
+          "تصميم نماذج البيانات وقواميس البيانات وقواعد الأعمال",
+          "تحليل الأنظمة المرجعية وإعادة هندسة العمليات والأنظمة",
+          "إعداد دراسات الجدوى والمواصفات الفنية ووثائق التصميم وخطط التنفيذ"
+        ],
+        "en": [
+          "Functional and non-functional requirements engineering, traceability and validation",
+          "Current-state and future-state business process analysis",
+          "Use case, data flow, business process and entity relationship modeling",
+          "Multi-layer and component-based software architecture",
+          "Data modeling, data dictionaries and business rule specification",
+          "Reference system analysis and business process re-engineering",
+          "Feasibility studies, technical specifications, design docs and implementation planning"
+        ]
+      },
+      "methodologiesLabel": {
+        "ar": "أبرز المنهجيات وأدوات النمذجة",
+        "en": "Core Methodologies & Modeling Techniques"
+      },
+      "methodologies": [
+        "SDLC",
+        "UML",
+        "BPMN",
+        "DFD",
+        "ERD",
+        "OOP",
+        "MVC",
+        "MVVM",
+        "Design Patterns",
+        "Modular Architecture",
+        "Layered Architecture"
+      ]
+    },
+    {
+      "tier": "03",
+      "id": "tier-applied",
+      "title": {
+        "ar": "ثالثًا — التقنيات التخصصية وتطبيقاتها الهندسية",
+        "en": "Tier 03 — Applied Engineering Technologies"
+      },
+      "subtitle": {
+        "ar": "9 مجالات تخصصية تطبيقية وبحثية عبر المنصات والأنظمة الموزعة والذكاء الاصطناعي",
+        "en": "9 Specialized Applied & R&D Domains Across Cross-Platform, Distributed Systems & AI"
+      },
+      "groups": [
+        {
+          "id": "cross-platform",
+          "title": {
+            "ar": "تطوير التطبيقات متعددة المنصات",
+            "en": "Cross-Platform Application Development"
+          },
+          "description": {
+            "ar": "تصميم وتنفيذ تطبيقات الويب والهاتف وسطح المكتب وتطبيقات الويب التقدمية وحلول التشغيل المحلي والعمل دون اتصال.",
+            "en": "Web, mobile, desktop and PWA engineering with OS integration and local-first offline capability."
+          },
+          "items": [
+            "Express.js",
+            "FastAPI",
+            "Next.js",
+            "Kotlin",
+            "Android SDK",
+            "Jetpack Compose",
+            "WebView",
+            "PWA",
+            "Service Workers",
+            "Capacitor",
+            "Windows Forms",
+            "Tauri",
+            "Room",
+            "SQLCipher"
+          ]
+        },
+        {
+          "id": "db-distributed",
+          "title": {
+            "ar": "هندسة قواعد البيانات والأنظمة الموزعة",
+            "en": "Database Engineering & Distributed Systems"
+          },
+          "description": {
+            "ar": "تبادل البيانات بين الأنظمة المحلية والمركزية، طوابير العمليات، المزامنة التزايدية، منع التكرار، ومعالجة التعارضات.",
+            "en": "Local-to-central data exchange, operation queues, incremental sync, idempotency and conflict resolution."
+          },
+          "items": [
+            "PostgreSQL",
+            "JSONB",
+            "IndexedDB",
+            "Sqflite",
+            "SQL Transactions",
+            "Offline-First",
+            "CDC",
+            "Idempotency",
+            "Optimistic Concurrency Control",
+            "Incremental Synchronization",
+            "Conflict Resolution"
+          ]
+        },
+        {
+          "id": "ai-knowledge",
+          "title": {
+            "ar": "الذكاء الاصطناعي وهندسة المعرفة",
+            "en": "Artificial Intelligence & Knowledge Engineering"
+          },
+          "description": {
+            "ar": "تكامل النماذج اللغوية التوليدية ومتعددة الوسائط، واسترجاع المعرفة والبحث الهجين وهندسة السياق والذاكرة المعرفية.",
+            "en": "Generative/multimodal LLM integration, lexical/semantic/hybrid retrieval, context engineering and cognitive memory."
+          },
+          "items": [
+            "LLMs",
+            "Generative AI",
+            "RAG",
+            "Gemini API",
+            "Gemini Live",
+            "Context Engineering",
+            "Semantic Search",
+            "Hybrid Retrieval",
+            "Vector Embeddings",
+            "BM25",
+            "RRF",
+            "Cosine Similarity",
+            "SQLite FTS5"
+          ]
+        },
+        {
+          "id": "algo-data",
+          "title": {
+            "ar": "الخوارزميات والتحسين وهندسة البيانات",
+            "en": "Algorithms, Optimization & Data Engineering"
+          },
+          "description": {
+            "ar": "البرمجة بالقيود وتخصيص الموارد، ومسارات جمع البيانات وتدقيقها وتحليلها الإحصائي والمعالجة المتوازية.",
+            "en": "Constraint programming, resource optimization, large-scale data pipelines, profiling and parallel processing."
+          },
+          "items": [
+            "Google OR-Tools",
+            "CP-SAT",
+            "Constraint Programming",
+            "Mathematical Optimization",
+            "Pandas",
+            "NumPy",
+            "PyArrow",
+            "Parquet",
+            "Multiprocessing",
+            "Multithreading",
+            "Google Colab",
+            "Kaggle"
+          ]
+        },
+        {
+          "id": "security-integration",
+          "title": {
+            "ar": "أمن التطبيقات وتكامل الأنظمة",
+            "en": "Application Security & Systems Integration"
+          },
+          "description": {
+            "ar": "المصادقة والتفويض وإدارة الأدوار وعزل البيانات، وتأمين الاتصال وتوثيق العمليات والاتصال الفوري.",
+            "en": "Authentication, RBAC, tenant isolation, secure communications, audit logging and real-time API integration."
+          },
+          "items": [
+            "REST APIs",
+            "Authentication",
+            "Authorization",
+            "RBAC",
+            "Tenant Isolation",
+            "WebAuthn",
+            "OpenID Connect",
+            "TOTP",
+            "AES-GCM",
+            "HMAC",
+            "Digital Signatures",
+            "TLS",
+            "Secure Storage",
+            "WebSocket",
+            "SSE",
+            "TCP/IP",
+            "UDP"
+          ]
+        },
+        {
+          "id": "infra-qa",
+          "title": {
+            "ar": "البنية التحتية والأتمتة وضمان الجودة",
+            "en": "Infrastructure, Automation & Quality Assurance"
+          },
+          "description": {
+            "ar": "إدارة المستودعات والإصدارات وأتمتة البناء والنشر وحزم التثبيت ومتابعة السجلات والنسخ الاحتياطي والاستعادة.",
+            "en": "Release management, CI/CD, installation packaging, diagnostics, software testing and disaster recovery."
+          },
+          "items": [
+            "Git",
+            "GitHub",
+            "GitHub Actions",
+            "CI/CD",
+            "PowerShell",
+            "Bash",
+            "Windows",
+            "Linux",
+            "Termux",
+            "Caddy",
+            "Hostinger",
+            "cPanel",
+            "XAMPP",
+            "Inno Setup",
+            "Build Automation",
+            "Software Testing",
+            "Backup & Disaster Recovery"
+          ]
+        },
+        {
+          "id": "robotics-iot",
+          "title": {
+            "ar": "الروبوتات والأنظمة المضمّنة والذكاء المادي",
+            "en": "Robotics, Embedded Systems & Physical AI"
+          },
+          "description": {
+            "ar": "تكامل المتحكمات والحساسات والكاميرات والمحركات ونماذج المراقبة والتحكم وتطبيقات الذكاء المادي.",
+            "en": "Microcontroller, sensor, camera and actuator integration with monitoring/control prototypes and physical AI."
+          },
+          "items": [
+            "ESP32",
+            "ESP32-CAM",
+            "Arduino",
+            "C/C++",
+            "FreeRTOS",
+            "IoT",
+            "Embedded Systems",
+            "BLE",
+            "I2C",
+            "SPI",
+            "Hardware Integration",
+            "Physical AI"
+          ]
+        },
+        {
+          "id": "voice-dsp",
+          "title": {
+            "ar": "الذكاء الصوتي ومعالجة الإشارات",
+            "en": "Voice Intelligence & Digital Signal Processing"
+          },
+          "description": {
+            "ar": "معالجة الصوت واستخراج الخصائص والبصمات، واكتشاف النشاط الصوتي وتتبع المتحدثين والاستدلال غير المتزامن.",
+            "en": "Audio feature extraction, fingerprinting, VAD, speaker tracking, asynchronous inference and live voice interaction."
+          },
+          "items": [
+            "Web Audio",
+            "ONNX Runtime",
+            "Sherpa-ONNX",
+            "Whisper.cpp",
+            "DSP",
+            "VAD",
+            "DFT",
+            "DCT",
+            "Log-Mel",
+            "Audio Fingerprinting",
+            "Speaker Tracking"
+          ]
+        },
+        {
+          "id": "product-ux",
+          "title": {
+            "ar": "تصميم المنتجات الرقمية وتجربة المستخدم",
+            "en": "Digital Product Design & User Experience"
+          },
+          "description": {
+            "ar": "تحليل سلوك المستخدم والنماذج التفاعلية وأنظمة التصميم والهوية البصرية والواجهات متعددة اللغات.",
+            "en": "User journey mapping, wireframing, interactive prototyping, design systems and multilingual responsive UI."
+          },
+          "items": [
+            "Figma",
+            "Adobe Illustrator",
+            "UI/UX",
+            "Wireframing",
+            "Interactive Prototyping",
+            "Design Systems",
+            "Responsive Web Design",
+            "SVG"
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "mrasim-erp",
+      "category": "erp",
+      "status": "completed",
+      "year": "Oct – Dec 2026",
+      "role": {
+        "ar": "مهندس النظم ومصمم المعمارية والمطور الرئيسي",
+        "en": "Lead Systems Architect & Full-Stack Engineer"
+      },
+      "image": "assets/projects/mrasim-erp/cover.jpg",
+      "gallery": [
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-01-dashboard.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Dashboard",
+            "en": "MRASIM (Windows Build 37 (QA)) — Dashboard"
+          },
+          "width": 1425,
+          "height": 1559,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-02-bookings.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Bookings",
+            "en": "MRASIM (Windows Build 37 (QA)) — Bookings"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-03-hall-record.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Hall Record",
+            "en": "MRASIM (Windows Build 37 (QA)) — Hall Record"
+          },
+          "width": 1425,
+          "height": 1029,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-04-pricing.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Pricing",
+            "en": "MRASIM (Windows Build 37 (QA)) — Pricing"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-05-calendar.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Calendar",
+            "en": "MRASIM (Windows Build 37 (QA)) — Calendar"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-06-catalog.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Catalog",
+            "en": "MRASIM (Windows Build 37 (QA)) — Catalog"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-07-work-task.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Work Task",
+            "en": "MRASIM (Windows Build 37 (QA)) — Work Task"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-08-quotation.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Quotation",
+            "en": "MRASIM (Windows Build 37 (QA)) — Quotation"
+          },
+          "width": 1425,
+          "height": 1153,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-09-invoice.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Invoice",
+            "en": "MRASIM (Windows Build 37 (QA)) — Invoice"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-10-finance.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Finance",
+            "en": "MRASIM (Windows Build 37 (QA)) — Finance"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-11-payment-reconciliation.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Payment Reconciliation",
+            "en": "MRASIM (Windows Build 37 (QA)) — Payment Reconciliation"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-12-ledger.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Ledger",
+            "en": "MRASIM (Windows Build 37 (QA)) — Ledger"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-13-booking-report.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Booking Report",
+            "en": "MRASIM (Windows Build 37 (QA)) — Booking Report"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-14-roles-users.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Roles Users",
+            "en": "MRASIM (Windows Build 37 (QA)) — Roles Users"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-15-sync.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Sync",
+            "en": "MRASIM (Windows Build 37 (QA)) — Sync"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-16-installer.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Installer",
+            "en": "MRASIM (Windows Build 37 (QA)) — Installer"
+          },
+          "width": 1024,
+          "height": 768,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-17-provision.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Provision",
+            "en": "MRASIM (Windows Build 37 (QA)) — Provision"
+          },
+          "width": 1024,
+          "height": 768,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-18-control-center.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Control Center",
+            "en": "MRASIM (Windows Build 37 (QA)) — Control Center"
+          },
+          "width": 1024,
+          "height": 768,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/01-windows-build37-19-supplier-submitted.png",
+          "caption": {
+            "ar": "مراسم (بناء ويندوز 37 (QA)) — Supplier Submitted (حالة تسليم للفحص، بيانات اختبارية)",
+            "en": "MRASIM (Windows Build 37 (QA)) — Supplier Submitted (Submitted for inspection, test data)"
+          },
+          "width": 1440,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": "01_Windows_Build37"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/02-golden-local-web-01-public-home.png",
+          "caption": {
+            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Public Home",
+            "en": "MRASIM (Golden Local Web) — Public Home"
+          },
+          "width": 1440,
+          "height": 900,
+          "kind": "screen",
+          "subgroup": "02_Golden_Local_Web"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/02-golden-local-web-02-hall-catalog.png",
+          "caption": {
+            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Hall Catalog",
+            "en": "MRASIM (Golden Local Web) — Hall Catalog"
+          },
+          "width": 1440,
+          "height": 900,
+          "kind": "screen",
+          "subgroup": "02_Golden_Local_Web"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/02-golden-local-web-03-hall-detail.png",
+          "caption": {
+            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Hall Detail",
+            "en": "MRASIM (Golden Local Web) — Hall Detail"
+          },
+          "width": 1440,
+          "height": 900,
+          "kind": "screen",
+          "subgroup": "02_Golden_Local_Web"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/02-golden-local-web-04-client-request.png",
+          "caption": {
+            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Client Request",
+            "en": "MRASIM (Golden Local Web) — Client Request"
+          },
+          "width": 1440,
+          "height": 900,
+          "kind": "screen",
+          "subgroup": "02_Golden_Local_Web"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/02-golden-local-web-05-supplier-orders.png",
+          "caption": {
+            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Supplier Orders",
+            "en": "MRASIM (Golden Local Web) — Supplier Orders"
+          },
+          "width": 1440,
+          "height": 900,
+          "kind": "screen",
+          "subgroup": "02_Golden_Local_Web"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/02-golden-local-web-06-mobile-request.png",
+          "caption": {
+            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Mobile Request",
+            "en": "MRASIM (Golden Local Web) — Mobile Request"
+          },
+          "width": 1080,
+          "height": 2400,
+          "kind": "screen",
+          "subgroup": "02_Golden_Local_Web"
+        },
+        {
+          "src": "assets/projects/mrasim-erp/02-golden-local-web-07-mobile-supplier.png",
+          "caption": {
+            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Mobile Supplier",
+            "en": "MRASIM (Golden Local Web) — Mobile Supplier"
+          },
+          "width": 1080,
+          "height": 2400,
+          "kind": "screen",
+          "subgroup": "02_Golden_Local_Web"
+        }
+      ],
+      "tech": [
+        "PHP 8.3+",
+        "MySQL 8.4 (InnoDB)",
+        "HTML5 / CSS3 / JS",
+        "PWA (IndexedDB / Dexie.js)",
+        "Tauri + FrankenPHP",
+        "Capacitor + SQLite",
+        "WebAuthn / TOTP",
+        "W3C Design Tokens"
+      ],
+      "metrics": [
+        {
+          "value": "42 / 66",
+          "label": {
+            "ar": "جدولًا علائقيًا (أساسي / شامل)",
+            "en": "Core MySQL / Full ERP Tables"
+          }
+        },
+        {
+          "value": "4",
+          "label": {
+            "ar": "عملات مدعومة (YER/SAR/USD)",
+            "en": "Currencies (YER-Old/New, SAR, USD)"
+          }
+        },
+        {
+          "value": "28",
+          "label": {
+            "ar": "قالب صلاحيات RBAC",
+            "en": "RBAC Role Templates"
+          }
+        }
+      ],
+      "ar": {
+        "title": "منظومة مراسيم ERP لإدارة صالات الأفراح والمناسبات",
+        "subtitle": "منصة مؤسسية ثنائية الركائز (Back-Office ERP + سوق متعدد البائعين والمستأجرين)",
+        "categoryLabel": "الأنظمة المؤسسية وERP",
+        "statusLabel": "مكتمل",
+        "summary": "منصة متكاملة لحجز وإدارة صالات الأفراح والمناسبات وفق الواقع التشغيلي اليمني، تجمع بين نظام ERP خلفي لإدارة الصالات وسوق رقمي متعدد المستأجرين (/store/{slug}) عبر الويب وPWA وسطح المكتب والهاتف.",
+        "problem": "تعاني صالات الأفراح والمناسبات من تضارب الحجوزات عبر الفترات اليومية المتعددة، وتعدد العملات المتداولة، وغياب آليات القفل الذري للعربون والعقود، فضلًا عن انقطاع الإنترنت الذي يتطلب استمرارية العمل محليًا دون تعارض عند المزامنة.",
+        "architecture": [
+          "نموذج تشغيلي ثنائي الركائز يدعم 3 فترات يومية (صباحية، مقيل، مسائية)، وفصل صالات النساء والرجال، و4 عملات (ريال قديم، ريال جديد، ريال سعودي، دولار) مع تنسيق RTL/BiDi.",
+          "مخطط قاعدة بيانات علائقي أساسي (V1.2.1) يضم 42 جدولًا و11 إجراءً مخزنًا على MySQL 8.4 InnoDB عبر 5 نطاقات (الهوية وRBAC، المتجر، الحجوزات والعقود، المحافظ المالية، المزامنة)، مع رؤية تشغيلية موسعة لـ 66 جدولًا و28 قالب صلاحيات.",
+          "تعدد منصات التشغيل: ويب وPWA عبر IndexedDB/Dexie.js، ونسخة سطح مكتب ويندوز عبر Tauri + FrankenPHP + SQLite، وتطبيق هاتف عبر Capacitor + SQLite، مع نسخة Hostinger Zero-MySQL بـ 66 جدول JSON.",
+          "أمن ومصادقة متعددة الأطراف تدعم Passkeys/WebAuthn وGoogle Identity وSMS OTP وTOTP 2FA وحماية PDO/CSRF/XSS وتقييد المعدل.",
+          "نظام تصميم متعدد السمات (Luminous Quiet Luxury وEmerald & Gold) موثق بـ W3C Design Tokens وحزمة واجهات من 4 إصدارات مكتملة."
+        ],
+        "impact": [
+          "منع تضارب الحجوزات عبر القفل الذري للفترات (Atomic Slot Locking) وفواصل التجهيز وآلة حالة رسمية للعقود والعربون والإلغاء.",
+          "تأمين استمرارية العمل دون إنترنت مع إبقاء الحجوزات المحلية غير مؤكدة حتى التحقق المركزي من عدم التعارض عند المزامنة.",
+          "اختبار فعلي في تعز والحوبان مع توثيق هندسي وأكاديمي متكامل وفق منهجية DSRM وBPMN وOOAD وUML وERD."
+        ]
+      },
+      "en": {
+        "title": "MRASIM ERP — Wedding & Event Hall Platform",
+        "subtitle": "Dual-Pillar Enterprise Venue ERP & Multi-Tenant Marketplace",
+        "categoryLabel": "Enterprise & ERP",
+        "statusLabel": "Completed",
+        "summary": "A comprehensive wedding and event hall booking and management platform tailored to Yemeni operations, uniting a Back-Office Venue ERP with a multi-vendor, multi-tenant marketplace (/store/{slug}) across Web, PWA, Desktop, and Mobile.",
+        "problem": "Event venues face frequent double-bookings across daily shifts, multi-currency accounting complexity, lack of atomic deposit/contract state controls, and intermittent connectivity requiring reliable offline-first operations.",
+        "architecture": [
+          "Dual-pillar operational model supporting 3 daily shifts (morning, afternoon/maqil, evening), separated women's and men's halls, and 4 currencies (YER-Old, YER-New, SAR, USD) with RTL/BiDi formatting.",
+          "Core MySQL 8.4 InnoDB schema (V1.2.1) with 42 tables and 11 Stored Procedures across 5 domains (Identity_RBAC, Storefront, Bookings_Contracts, Finance_MultiWallets, Platform_Sync), scaling to a 66-table operational blueprint with 28 RBAC role templates.",
+          "Cross-platform deployment: Web & PWA (IndexedDB + Dexie.js), Windows Desktop (Tauri + FrankenPHP + SQLite), Mobile (Capacitor + SQLite), plus a Zero-MySQL Hostinger PHP + 66 JSON-table edition.",
+          "Multi-party authentication supporting WebAuthn/Passkeys, Google Identity Services, SMS OTP, TOTP 2FA, rate limiting, and PDO/CSRF/XSS protections.",
+          "Multi-theme W3C Design Tokens system (Luminous Quiet Luxury & Emerald & Gold) powering 4 finalized desktop and mobile UI editions."
+        ],
+        "impact": [
+          "Eliminated double-booking conflicts via atomic slot locking, turnover buffers, and a formal deposit/cancellation state machine.",
+          "Enabled reliable offline-first operations where local bookings remain unconfirmed until central server conflict verification on sync.",
+          "Field-tested in Taiz and Al-Hawban with complete DSRM, BPMN, OOAD, UML, and ERD engineering documentation."
+        ]
+      },
+      "cardRole": {
+        "ar": "مهندس النظم والمطور الرئيسي",
+        "en": "Lead Systems Architect"
+      }
+    },
+    {
+      "id": "university-timetabling",
+      "category": "ai",
+      "status": "completed",
+      "year": "2024 – 2025",
+      "role": {
+        "ar": "مطور خوارزميات التحسين ومهندس قاعدة البيانات",
+        "en": "Optimization Algorithm & Database Engineer"
+      },
+      "image": "assets/projects/university-timetabling/cover.jpg",
+      "gallery": [
+        {
+          "src": "assets/projects/university-timetabling/01-dashboard.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Dashboard (من تقرير التخرج)",
+            "en": "University Timetabling — Dashboard (From graduation report)"
+          },
+          "width": 1342,
+          "height": 716,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/02-daily-schedule.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Daily Schedule (أسماء محاضرين مطموسة للخصوصية)",
+            "en": "University Timetabling — Daily Schedule (Lecturer names redacted)"
+          },
+          "width": 1270,
+          "height": 552,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/03-schedule-analytics.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Schedule Analytics (من تقرير التخرج)",
+            "en": "University Timetabling — Schedule Analytics (From graduation report)"
+          },
+          "width": 1406,
+          "height": 824,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/04-initial-settings.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Initial Settings (من تقرير التخرج)",
+            "en": "University Timetabling — Initial Settings (From graduation report)"
+          },
+          "width": 1270,
+          "height": 629,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/05-faculty-management.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Faculty Management (من تقرير التخرج)",
+            "en": "University Timetabling — Faculty Management (From graduation report)"
+          },
+          "width": 1203,
+          "height": 940,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/06-department-creation.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Department Creation (من تقرير التخرج)",
+            "en": "University Timetabling — Department Creation (From graduation report)"
+          },
+          "width": 1267,
+          "height": 620,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/07-department-management.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Department Management (من تقرير التخرج)",
+            "en": "University Timetabling — Department Management (From graduation report)"
+          },
+          "width": 1267,
+          "height": 624,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/08-room-availability.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Room Availability (من تقرير التخرج)",
+            "en": "University Timetabling — Room Availability (From graduation report)"
+          },
+          "width": 1153,
+          "height": 936,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/09-course-management.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Course Management (من تقرير التخرج)",
+            "en": "University Timetabling — Course Management (From graduation report)"
+          },
+          "width": 1270,
+          "height": 493,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/10-practical-course-assignment.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Practical Course Assignment (من تقرير التخرج)",
+            "en": "University Timetabling — Practical Course Assignment (From graduation report)"
+          },
+          "width": 1268,
+          "height": 625,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/11-practical-course-assignments.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Practical Course Assignments (من تقرير التخرج)",
+            "en": "University Timetabling — Practical Course Assignments (From graduation report)"
+          },
+          "width": 1271,
+          "height": 624,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/12-theory-course-assignment.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Theory Course Assignment (من تقرير التخرج)",
+            "en": "University Timetabling — Theory Course Assignment (From graduation report)"
+          },
+          "width": 1271,
+          "height": 624,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/13-lab-allocation.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Lab Allocation (من تقرير التخرج)",
+            "en": "University Timetabling — Lab Allocation (From graduation report)"
+          },
+          "width": 1267,
+          "height": 626,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/14-lab-allocation-status.jpeg",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Lab Allocation Status (من تقرير التخرج)",
+            "en": "University Timetabling — Lab Allocation Status (From graduation report)"
+          },
+          "width": 1270,
+          "height": 828,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/15-staff-lecturer-availability.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Staff Lecturer Availability (من تقرير التخرج)",
+            "en": "University Timetabling — Staff Lecturer Availability (From graduation report)"
+          },
+          "width": 1268,
+          "height": 623,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/16-local-lecturer-availability.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Local Lecturer Availability (من تقرير التخرج)",
+            "en": "University Timetabling — Local Lecturer Availability (From graduation report)"
+          },
+          "width": 1269,
+          "height": 623,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/17-lecturer-course-assignment.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Lecturer Course Assignment (أسماء محاضرين مطموسة للخصوصية)",
+            "en": "University Timetabling — Lecturer Course Assignment (Lecturer names redacted)"
+          },
+          "width": 1153,
+          "height": 935,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/18-pre-generation-validation.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Pre Generation Validation (من تقرير التخرج)",
+            "en": "University Timetabling — Pre Generation Validation (From graduation report)"
+          },
+          "width": 1269,
+          "height": 623,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/19-cp-sat-generation-log.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Cp Sat Generation Log (من تقرير التخرج)",
+            "en": "University Timetabling — Cp Sat Generation Log (From graduation report)"
+          },
+          "width": 1153,
+          "height": 934,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/20-generated-schedule.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Generated Schedule (أسماء محاضرين مطموسة للخصوصية)",
+            "en": "University Timetabling — Generated Schedule (Lecturer names redacted)"
+          },
+          "width": 1153,
+          "height": 678,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/21-report-by-lecturer.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Report By Lecturer (أسماء محاضرين مطموسة للخصوصية)",
+            "en": "University Timetabling — Report By Lecturer (Lecturer names redacted)"
+          },
+          "width": 1269,
+          "height": 724,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/22-report-by-day.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Report By Day (أسماء محاضرين مطموسة للخصوصية)",
+            "en": "University Timetabling — Report By Day (Lecturer names redacted)"
+          },
+          "width": 1153,
+          "height": 663,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/university-timetabling/23-report-by-room.png",
+          "caption": {
+            "ar": "محرك الجدولة الجامعية — Report By Room (من تقرير التخرج)",
+            "en": "University Timetabling — Report By Room (From graduation report)"
+          },
+          "width": 1269,
+          "height": 616,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        }
+      ],
+      "tech": [
+        "Python",
+        "Google OR-Tools (CP-SAT)",
+        "Pandas",
+        "Java",
+        "MySQL / PostgreSQL"
+      ],
+      "metrics": [
+        {
+          "value": "~2 Min",
+          "label": {
+            "ar": "زمن التوليد بدل شهر يدويًا",
+            "en": "Generation vs. ~1 Month Manual"
+          }
+        },
+        {
+          "value": "3rd",
+          "label": {
+            "ar": "المركز الثالث لمشاريع التخرج",
+            "en": "3rd Place Graduation Project"
+          }
+        },
+        {
+          "value": "23",
+          "label": {
+            "ar": "جدولًا علائقيًا بالمنظومة",
+            "en": "Relational Schema Tables"
+          }
+        }
+      ],
+      "ar": {
+        "title": "منظومة الجدولة الجامعية الآلية (CP-SAT Timetabling)",
+        "subtitle": "محرك ذكي لتوليد الجداول الدراسية باستخدام حل مسائل القيود (CSP) — المركز الثالث",
+        "categoryLabel": "الذكاء الاصطناعي والتحسين",
+        "statusLabel": "مكتمل · المركز الثالث",
+        "summary": "نظام تحسين وتوليد آلي للجداول الدراسية الجامعية يعتمد على برمجة القيود (CSP / CP-SAT)، حصد المركز الثالث على مستوى مشاريع التخرج في جامعة الحكمة وتم التحقق منه ميدانيًا في كلية الصيدلة بجامعة صنعاء.",
+        "problem": "يستغرق إعداد الجداول الدراسية الجامعية يدويًا قرابة شهر كامل في كل فصل دراسي، مع احتمالية عالية لتعارض القاعات وأعضاء هيئة التدريس والمستويات والشعب الدراسية.",
+        "architecture": [
+          "صياغة مشكلة الجدولة كمسألة استيفاء قيود (CSP) باستخدام محرك Google OR-Tools CP-SAT للوصول إلى حلول مثالية خالية من التعارضات.",
+          "قاعدة بيانات علائقية مكونة من 23 جدولًا (MySQL / PostgreSQL) تغطي الجامعات، الفروع، الكليات، الأقسام، المستويات، الشعب، القاعات، والجلسات.",
+          "خط معالجة بيانات باستخدام Pandas لقراءة وتنظيف والتحقق من مدخلات المقررات والقاعات وأوقات التفرغ.",
+          "تطوير نسخة مهجّرة إلى لغة Java لتوسيع قابلية التكامل مع الأنظمة الجامعية المؤسسية القائمة."
+        ],
+        "impact": [
+          "تقليص زمن إعداد الجدول الدراسي الكامل من نحو شهر واحد من العمل اليدوي إلى قرابة دقيقتين فقط.",
+          "الفوز بالمركز الثالث بين مشاريع التخرج (2024–2025) والتحقق الميداني الناجح ببيانات كلية الصيدلة بجامعة صنعاء (أكتوبر 2025)."
+        ]
+      },
+      "en": {
+        "title": "Automated University Timetabling System",
+        "subtitle": "CSP Optimization Engine (OR-Tools CP-SAT) — 3rd Place Graduation Project",
+        "categoryLabel": "Applied AI & Optimization",
+        "statusLabel": "Completed · 3rd Place",
+        "summary": "A Constraint Satisfaction Problem (CSP) academic scheduling engine built with Python and Google OR-Tools CP-SAT, awarded 3rd Place among graduation projects at Al-Hikma University and field-validated with Sana'a University Faculty of Pharmacy data.",
+        "problem": "Manual university timetable generation takes roughly one month per semester and frequently suffers from room, lecturer, section, and academic-level clashes.",
+        "architecture": [
+          "Formulated academic scheduling as a Constraint Satisfaction Problem solved via Google OR-Tools CP-SAT for clash-free optimal allocations.",
+          "23-table MySQL/PostgreSQL relational schema modeling Universities, Branches, Faculties, Departments, Levels, Sections, Rooms, and Sessions.",
+          "Automated data ingestion, cleaning, and constraint validation pipeline built with Pandas.",
+          "Java migration path engineered for broader enterprise university system integration."
+        ],
+        "impact": [
+          "Reduced end-to-end timetable generation from ~1 month of manual effort to ~2 minutes.",
+          "Won 3rd Place among graduation projects (2024–2025) and passed field validation at Sana'a University Faculty of Pharmacy (Oct 2025)."
+        ]
+      },
+      "cardRole": {
+        "ar": "مهندس الخوارزميات والبيانات",
+        "en": "Optimization & DB Engineer"
+      }
+    },
+    {
+      "id": "nes-edu",
+      "category": "web",
+      "status": "completed",
+      "year": "2026",
+      "role": {
+        "ar": "مهندس النظم ومطور المنصة المتكاملة",
+        "en": "Systems Architect & Full-Stack Developer"
+      },
+      "image": "assets/projects/nes-edu/cover.jpg",
+      "gallery": [
+        {
+          "src": "assets/projects/nes-edu/01-courses-catalog.png",
+          "caption": {
+            "ar": "NES EDU V3.14 (بوابة الطالب) — Courses Catalog",
+            "en": "NES EDU V3.14 (Student Portal) — Courses Catalog"
+          },
+          "width": 2120,
+          "height": 2000,
+          "kind": "screen",
+          "subgroup": "screens"
+        },
+        {
+          "src": "assets/projects/nes-edu/02-curriculum-plan.png",
+          "caption": {
+            "ar": "NES EDU V3.14 (بوابة الطالب) — Curriculum Plan",
+            "en": "NES EDU V3.14 (Student Portal) — Curriculum Plan"
+          },
+          "width": 2120,
+          "height": 2000,
+          "kind": "screen",
+          "subgroup": "screens"
+        },
+        {
+          "src": "assets/projects/nes-edu/03-lessons-search.png",
+          "caption": {
+            "ar": "NES EDU V3.14 (بوابة الطالب) — Lessons Search",
+            "en": "NES EDU V3.14 (Student Portal) — Lessons Search"
+          },
+          "width": 2120,
+          "height": 2000,
+          "kind": "screen",
+          "subgroup": "screens"
+        },
+        {
+          "src": "assets/projects/nes-edu/04-lesson-videos.png",
+          "caption": {
+            "ar": "NES EDU V3.14 (بوابة الطالب) — Lesson Videos",
+            "en": "NES EDU V3.14 (Student Portal) — Lesson Videos"
+          },
+          "width": 2120,
+          "height": 2000,
+          "kind": "screen",
+          "subgroup": "screens"
+        },
+        {
+          "src": "assets/projects/nes-edu/05-tasks-activities.png",
+          "caption": {
+            "ar": "NES EDU V3.14 (بوابة الطالب) — Tasks Activities",
+            "en": "NES EDU V3.14 (Student Portal) — Tasks Activities"
+          },
+          "width": 2120,
+          "height": 2000,
+          "kind": "screen",
+          "subgroup": "screens"
+        },
+        {
+          "src": "assets/projects/nes-edu/06-assignment-submission.png",
+          "caption": {
+            "ar": "NES EDU V3.14 (بوابة الطالب) — Assignment Submission",
+            "en": "NES EDU V3.14 (Student Portal) — Assignment Submission"
+          },
+          "width": 2120,
+          "height": 2000,
+          "kind": "screen",
+          "subgroup": "screens"
+        },
+        {
+          "src": "assets/projects/nes-edu/07-project-stages.png",
+          "caption": {
+            "ar": "NES EDU V3.14 (بوابة الطالب) — Project Stages",
+            "en": "NES EDU V3.14 (Student Portal) — Project Stages"
+          },
+          "width": 2120,
+          "height": 2000,
+          "kind": "screen",
+          "subgroup": "screens"
+        },
+        {
+          "src": "assets/projects/nes-edu/08-mobile-courses.png",
+          "caption": {
+            "ar": "NES EDU V3.14 (بوابة الطالب) — Mobile Courses",
+            "en": "NES EDU V3.14 (Student Portal) — Mobile Courses"
+          },
+          "width": 1260,
+          "height": 2880,
+          "kind": "screen",
+          "subgroup": "screens"
+        },
+        {
+          "src": "assets/projects/nes-edu/09-interactive-quiz.png",
+          "caption": {
+            "ar": "NES EDU V3.14 (بوابة الطالب) — Interactive Quiz",
+            "en": "NES EDU V3.14 (Student Portal) — Interactive Quiz"
+          },
+          "width": 2120,
+          "height": 2000,
+          "kind": "screen",
+          "subgroup": "screens"
+        }
+      ],
+      "tech": [
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "PWA",
+        "RBAC",
+        "OpenID Connect",
+        "WebAuthn"
+      ],
+      "metrics": [
+        {
+          "value": "PWA",
+          "label": {
+            "ar": "تطبيق ويب تقدمي متجاوب",
+            "en": "Installable Cross-Device PWA"
+          }
+        },
+        {
+          "value": "OIDC",
+          "label": {
+            "ar": "مصادقة OpenID وWebAuthn",
+            "en": "OpenID Connect & WebAuthn"
+          }
+        },
+        {
+          "value": "RBAC",
+          "label": {
+            "ar": "صلاحيات أكاديمية متعددة",
+            "en": "Multi-Role Academic Governance"
+          }
+        }
+      ],
+      "ar": {
+        "title": "منصة NES EDU لإدارة التعليم والتعلم (LMS)",
+        "subtitle": "نظام إدارة أكاديمي وتعليمي ضمن منظومة NES المعيارية",
+        "categoryLabel": "منصات الويب والتعليم",
+        "statusLabel": "مكتمل",
+        "summary": "منصة متكاملة لإدارة التعليم الأكاديمي والتعلم الإلكتروني (LMS) ضمن منظومة NES (Nexterasys)، مصممة لتعمل كتطبيق ويب تقدمي (PWA) مع أمن مصادقة حديث وصلاحيات دقيقة.",
+        "problem": "حاجة المؤسسات التعليمية إلى منصة موحدة تجمع إدارة المقررات والطلاب والتقييمات والصلاحيات الأكاديمية مع إمكانية العمل بسلاسة على الويب والهواتف دون تعقيد البنية التحتية.",
+        "architecture": [
+          "واجهة خلفية مبنية بـ PHP وقاعدة بيانات MySQL مطبّعة لإدارة المقررات والتسجيل والطلاب والتقييمات والحضور.",
+          "تطبيق ويب تقدمي (PWA) بواجهة JavaScript متجاوبة تدعم الوصول السريع من الحاسوب والهاتف.",
+          "نظام صلاحيات قائم على الأدوار (RBAC) يفصل مهام الإدارة وهيئة التدريس والطلاب بوضوح تام.",
+          "دعم معايير المصادقة الحديثة عبر OpenID Connect وWebAuthn لتأمين الحسابات الأكاديمية."
+        ],
+        "impact": [
+          "إنجاز منصة تعليمية متكاملة وجاهزة للنشر ضمن حزمة حلول منظومة NES (2026).",
+          "توفير تجربة استخدام آمنة وموحدة للمؤسسات التعليمية مع قابلية التكامل المباشر مع نواة NES Core."
+        ]
+      },
+      "en": {
+        "title": "NES EDU — Academic Management & Learning Platform (LMS)",
+        "subtitle": "Modular Education & LMS Vertical within the NES Ecosystem",
+        "categoryLabel": "Web & LMS Platforms",
+        "statusLabel": "Completed",
+        "summary": "A complete Academic Management & Learning Management System (LMS) within the NES (Nexterasys) ecosystem, delivered as a responsive PWA with modern authentication and granular role governance.",
+        "problem": "Educational institutions need a unified platform for courses, student records, assessments, and academic workflows that operates smoothly across desktop and mobile without heavy infrastructure overhead.",
+        "architecture": [
+          "PHP backend and normalized MySQL database managing courses, enrollments, assessments, and academic records.",
+          "Progressive Web App (PWA) frontend in JavaScript for responsive desktop and mobile access.",
+          "Role-Based Access Control (RBAC) cleanly separating administrative, faculty, and student privileges.",
+          "Modern identity security integrating OpenID Connect and WebAuthn."
+        ],
+        "impact": [
+          "Delivered a complete, production-ready LMS vertical within the NES ecosystem (2026).",
+          "Provided secure, unified academic management architected to plug seamlessly into the NES Core kernel."
+        ]
+      },
+      "cardRole": {
+        "ar": "مهندس النظم ومطور المنصة",
+        "en": "Systems & Full-Stack Architect"
+      }
+    },
+    {
+      "id": "nes-accounting",
+      "category": "erp",
+      "status": "completed",
+      "year": "2026",
+      "role": {
+        "ar": "مهندس الأنظمة المالية ومصمم النواة",
+        "en": "Enterprise Financial Systems Architect"
+      },
+      "image": "assets/projects/nes-accounting/cover.jpg",
+      "gallery": [
+        {
+          "src": "assets/projects/nes-accounting/01-accounting-web-01-dashboard.png",
+          "caption": {
+            "ar": "NES Accounting (ويب محلي) — Dashboard",
+            "en": "NES Accounting (Local Web) — Dashboard"
+          },
+          "width": 824,
+          "height": 1830,
+          "kind": "screen",
+          "subgroup": "01_Accounting_Web"
+        },
+        {
+          "src": "assets/projects/nes-accounting/01-accounting-web-02-add-account.png",
+          "caption": {
+            "ar": "NES Accounting (ويب محلي) — Add Account",
+            "en": "NES Accounting (Local Web) — Add Account"
+          },
+          "width": 824,
+          "height": 1830,
+          "kind": "screen",
+          "subgroup": "01_Accounting_Web"
+        },
+        {
+          "src": "assets/projects/nes-accounting/01-accounting-web-03-select-account.png",
+          "caption": {
+            "ar": "NES Accounting (ويب محلي) — Select Account",
+            "en": "NES Accounting (Local Web) — Select Account"
+          },
+          "width": 824,
+          "height": 1830,
+          "kind": "screen",
+          "subgroup": "01_Accounting_Web"
+        },
+        {
+          "src": "assets/projects/nes-accounting/01-accounting-web-04-financial-entry.png",
+          "caption": {
+            "ar": "NES Accounting (ويب محلي) — Financial Entry",
+            "en": "NES Accounting (Local Web) — Financial Entry"
+          },
+          "width": 824,
+          "height": 1830,
+          "kind": "screen",
+          "subgroup": "01_Accounting_Web"
+        },
+        {
+          "src": "assets/projects/nes-accounting/01-accounting-web-05-advanced-entry.png",
+          "caption": {
+            "ar": "NES Accounting (ويب محلي) — Advanced Entry",
+            "en": "NES Accounting (Local Web) — Advanced Entry"
+          },
+          "width": 824,
+          "height": 1830,
+          "kind": "screen",
+          "subgroup": "01_Accounting_Web"
+        },
+        {
+          "src": "assets/projects/nes-accounting/01-accounting-web-06-ledger-wide-v8.png",
+          "caption": {
+            "ar": "NES Accounting (ويب محلي) — Ledger Wide V8",
+            "en": "NES Accounting (Local Web) — Ledger Wide V8"
+          },
+          "width": 1280,
+          "height": 844,
+          "kind": "screen",
+          "subgroup": "01_Accounting_Web"
+        },
+        {
+          "src": "assets/projects/nes-accounting/01-accounting-web-07-transaction-details-v9.png",
+          "caption": {
+            "ar": "NES Accounting (ويب محلي) — Transaction Details V9",
+            "en": "NES Accounting (Local Web) — Transaction Details V9"
+          },
+          "width": 366,
+          "height": 493,
+          "kind": "screen",
+          "subgroup": "01_Accounting_Web"
+        },
+        {
+          "src": "assets/projects/nes-accounting/01-accounting-web-08-transaction-details-wide-v9.png",
+          "caption": {
+            "ar": "NES Accounting (ويب محلي) — Transaction Details Wide V9",
+            "en": "NES Accounting (Local Web) — Transaction Details Wide V9"
+          },
+          "width": 1256,
+          "height": 540,
+          "kind": "screen",
+          "subgroup": "01_Accounting_Web"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-01-setup-owner.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Setup Owner",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Setup Owner"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-02-setup-backup.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Setup Backup",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Setup Backup"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-03-setup-currency.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Setup Currency",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Setup Currency"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-04-login.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Login",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Login"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-05-home.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Home",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Home"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-06-home-expanded.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Home Expanded",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Home Expanded"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-07-add-account.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Add Account",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Add Account"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-08-unified-entry.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Unified Entry",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Unified Entry"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-09-entry-advanced.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Entry Advanced",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Entry Advanced"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-10-main-menu.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Main Menu",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Main Menu"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-11-account-ledger.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Account Ledger",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Account Ledger"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-12-ledger-filters.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Ledger Filters",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Ledger Filters"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        },
+        {
+          "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-40-whatsapp-after-save.png",
+          "caption": {
+            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Whatsapp After Save",
+            "en": "NES DebtLedger (Android Pre-Sign QA) — Whatsapp After Save"
+          },
+          "width": 320,
+          "height": 640,
+          "kind": "screen",
+          "subgroup": "02_NES_DebtLedger_Android_QA"
+        }
+      ],
+      "tech": [
+        ".NET 8 / C# (Native AOT)",
+        "ASP.NET Core Minimal APIs",
+        "PostgreSQL 16 (RLS)",
+        "SQLite",
+        "Flutter / Dart",
+        "AES-256"
+      ],
+      "metrics": [
+        {
+          "value": "AOT",
+          "label": {
+            "ar": "تجميع .NET 8 Native AOT",
+            "en": ".NET 8 Native AOT Runtime"
+          }
+        },
+        {
+          "value": "RLS",
+          "label": {
+            "ar": "عزل صفوف PostgreSQL 16",
+            "en": "PostgreSQL 16 Row-Level Security"
+          }
+        },
+        {
+          "value": "AES-256",
+          "label": {
+            "ar": "تشفير على مستوى الأعمدة",
+            "en": "Column-Level Encryption"
+          }
+        }
+      ],
+      "ar": {
+        "title": "منظومة NES المحاسبية وأنظمة الأعمال المؤسسية",
+        "subtitle": "محرك محاسبي بالقيد المزدوج ونواة NES Core للعمل دون اتصال (Offline-First)",
+        "categoryLabel": "الأنظمة المؤسسية وERP",
+        "statusLabel": "مكتمل",
+        "summary": "نظام محاسبي وأعمال مؤسسي مبني فوق نواة NES Core، يدعم القيد المزدوج، دفاتر الأستاذ، الفوترة، المخزون، والتسوية المالية، مع عمل محلي فوري ومزامنة سحابية آمنة.",
+        "problem": "تواجه المنشآت التجارية تحديات في موثوقية الأنظمة المحاسبية عند انقطاع الشبكة، وحماية البيانات المالية الحساسة، وغياب التوحيد بين الفروع والمخزون والتدقيق.",
+        "architecture": [
+          "محرك محاسبي صارم يعتمد القيد المزدوج (Double-Entry) وإدارة دفاتر الأستاذ والفواتير والمخزون والتسويات المالية.",
+          "نواة NES Core مبنية بـ .NET 8 / C# مع تجميع Native AOT وASP.NET Core Minimal APIs وعملاء Flutter متعددي المنصات.",
+          "تخزين محلي أولًا عبر SQLite ومزامنة مركزية عبر PostgreSQL 16 مع أمن مستوى الصفوف (RLS) ونمط Outbox/Inbox.",
+          "طبقات حماية متقدمة تشمل التشفير على مستوى الأعمدة AES-256، وربط العتاد، والتوقيع الرقمي، وسجلات التدقيق غير القابلة للتعديل."
+        ],
+        "impact": [
+          "دعم أوضاع النشر المرنة: نسخة محلية أحادية الملف (On-Premise .exe)، وسحابة المؤسسات (SaaS)، والوضع الهجين.",
+          "ضمان سلامة القيود المالية وتوافقها المحاسبي حتى في بيئات العمل المتقطعة الاتصال."
+        ]
+      },
+      "en": {
+        "title": "NES Accounting & Enterprise Business Systems",
+        "subtitle": "Double-Entry Accounting & Offline-First Enterprise Kernel (NES Core)",
+        "categoryLabel": "Enterprise & ERP",
+        "statusLabel": "Completed",
+        "summary": "An enterprise accounting and business management suite built on the NES Core kernel, delivering double-entry bookkeeping, general ledgers, invoicing, inventory, and financial reconciliation with offline-first sync.",
+        "problem": "Businesses require strict accounting integrity, sensitive financial data protection, and uninterrupted operation across branches even during network outages.",
+        "architecture": [
+          "Strict double-entry accounting engine covering general ledgers, invoicing, inventory tracking, and financial reconciliation.",
+          "NES Core built on .NET 8 (LTS) / C# with Native AOT compilation, ASP.NET Core Minimal APIs, and cross-platform Flutter clients.",
+          "Local-first SQLite persistence syncing to a central PostgreSQL 16 hub with Row-Level Security (RLS) via Outbox/Inbox.",
+          "Defense-in-depth security: AES-256 column-level encryption, hardware binding, code signing, and immutable audit logging."
+        ],
+        "impact": [
+          "Supports flexible deployment across single-file On-Premise (.exe), Enterprise SaaS, and Hybrid topologies.",
+          "Guarantees financial consistency and auditability under intermittent connectivity."
+        ]
+      },
+      "cardRole": {
+        "ar": "مهندس الأنظمة المالية والنواة",
+        "en": "Financial Systems Architect"
+      }
+    },
+    {
+      "id": "mutaz-marketplace",
+      "category": "web",
+      "status": "in_progress",
+      "year": "Nov 2026 – Present",
+      "role": {
+        "ar": "مهندس النظم وهندسة البيانات والمنصة",
+        "en": "Systems, Data & Marketplace Architect"
+      },
+      "image": "assets/projects/mutaz-marketplace/cover.jpg",
+      "gallery": [
+        {
+          "src": "assets/projects/mutaz-marketplace/01-home-desktop.png",
+          "caption": {
+            "ar": "سوق معتز V9 (نموذج تفاعلي تجريبي) — Home Desktop",
+            "en": "Mutaz Marketplace V9 (Interactive Demo) — Home Desktop"
+          },
+          "width": 2160,
+          "height": 1440,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/mutaz-marketplace/02-catalog-desktop.png",
+          "caption": {
+            "ar": "سوق معتز V9 (نموذج تفاعلي تجريبي) — Catalog Desktop",
+            "en": "Mutaz Marketplace V9 (Interactive Demo) — Catalog Desktop"
+          },
+          "width": 2160,
+          "height": 1440,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/mutaz-marketplace/03-product-details.png",
+          "caption": {
+            "ar": "سوق معتز V9 (نموذج تفاعلي تجريبي) — Product Details",
+            "en": "Mutaz Marketplace V9 (Interactive Demo) — Product Details"
+          },
+          "width": 2160,
+          "height": 1440,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/mutaz-marketplace/04-vendor-offers.png",
+          "caption": {
+            "ar": "سوق معتز V9 (نموذج تفاعلي تجريبي) — Vendor Offers",
+            "en": "Mutaz Marketplace V9 (Interactive Demo) — Vendor Offers"
+          },
+          "width": 2160,
+          "height": 1440,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/mutaz-marketplace/05-cart-desktop.png",
+          "caption": {
+            "ar": "سوق معتز V9 (نموذج تفاعلي تجريبي) — Cart Desktop",
+            "en": "Mutaz Marketplace V9 (Interactive Demo) — Cart Desktop"
+          },
+          "width": 2160,
+          "height": 1440,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/mutaz-marketplace/06-checkout-demo.png",
+          "caption": {
+            "ar": "سوق معتز V9 (نموذج تفاعلي تجريبي) — Checkout Demo",
+            "en": "Mutaz Marketplace V9 (Interactive Demo) — Checkout Demo"
+          },
+          "width": 2160,
+          "height": 1440,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/mutaz-marketplace/07-merchant-directory.png",
+          "caption": {
+            "ar": "سوق معتز V9 (نموذج تفاعلي تجريبي) — Merchant Directory",
+            "en": "Mutaz Marketplace V9 (Interactive Demo) — Merchant Directory"
+          },
+          "width": 2160,
+          "height": 1440,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/mutaz-marketplace/08-catalog-mobile.png",
+          "caption": {
+            "ar": "سوق معتز V9 (نموذج تفاعلي تجريبي) — Catalog Mobile",
+            "en": "Mutaz Marketplace V9 (Interactive Demo) — Catalog Mobile"
+          },
+          "width": 780,
+          "height": 1688,
+          "kind": "screen",
+          "subgroup": ""
+        }
+      ],
+      "tech": [
+        "JSON Schema & Validation",
+        "Python QA & Mutation Testing",
+        "Multi-Vendor RBAC",
+        "i18n (Amharic / EN / AR)",
+        "E-Commerce Taxonomy"
+      ],
+      "metrics": [
+        {
+          "value": "4,977",
+          "label": {
+            "ar": "ارتباط سمات محلول",
+            "en": "Resolved Attribute Bindings"
+          }
+        },
+        {
+          "value": "20 / 351",
+          "label": {
+            "ar": "قسمًا / نوع منتج",
+            "en": "Departments / Product Types"
+          }
+        },
+        {
+          "value": "25 / 25",
+          "label": {
+            "ar": "اختبار تحقق وطفرة ناجح",
+            "en": "QA & Mutation Tests Passed"
+          }
+        }
+      ],
+      "ar": {
+        "title": "منصة معتز للتجارة الإلكترونية متعددة البائعين (ALMUTAZ Marketplace)",
+        "subtitle": "كتالوج رئيسي وهندسة سوق تجاري متعدد الأقسام واللغات على مستوى وطني",
+        "categoryLabel": "التجارة الإلكترونية والويب",
+        "statusLabel": "قيد التنفيذ",
+        "summary": "مشروع سوق تجاري إلكتروني متعدد البائعين والأقسام يستهدف السوق الإثيوبي بثلاث لغات (بما فيها الأمهرية)، مع بناء كتالوج هندسي رئيسي ومحرك قواعد تحقق آلي متوافق تنظيميًا.",
+        "problem": "يتطلب إطلاق سوق تجاري متعدد الأقسام على نطاق وطني شجرة تصنيف خالية من التداخل، وقواعد سمات دقيقة لمئات أنواع المنتجات، وتوطينًا لغويًا وتنظيميًا متوافقًا مع التشريعات المحلية.",
+        "architecture": [
+          "هندسة كتالوج رئيسي يغطي 20 قسمًا (CAT-01 إلى CAT-20)، و129 فئة فرعية (L2)، و159 فئة اختيارية (L3)، و351 نوع منتج.",
+          "بناء 388 سمة فريدة و4,977 ارتباط سمات محلولًا، مع 181 علامة تجارية و130 وسمًا و81 مجموعة و204 قاعدة RBAC و190 زوج تداخل بين الأقسام.",
+          "توسيع المرحلة الثانية (404 ملفات) لتشمل 272 كلمة مفتاحية، و136 مرادفًا سياقيًا، و1,562 مدخل ترجمة، و334 ربط تصنيف خارجي، وملف validation_rules.json التنفيذي.",
+          "منظومة اختبارات آلية (run_phase2_tests.py) حققت 15/15 في اختبارات التحقق و10/10 في اختبارات الطفرة (Mutation Tests).",
+          "خارطة بناء المنصة الكاملة: واجهة متجر بثلاث لغات، عزل المتاجر، تكاملات الدفع والشحن الإثيوبية، ونقاط البيع والمخزون دون اتصال، وتطبيقات Android/iOS."
+        ],
+        "impact": [
+          "تسليم حزمتي المرحلة الأولى (357 ملفًا) والمرحلة الثانية (404 ملفات) كمواصفات هندسية محققة آليًا بنسبة 100%.",
+          "تأسيس بنية تصنيف وتحقق قابلة للتوسع تمنع تكرار المنتجات أو تعارض السمات عبر الأقسام الـ 20."
+        ]
+      },
+      "en": {
+        "title": "Mutaz Multi-Vendor E-Commerce Marketplace (ALMUTAZ)",
+        "subtitle": "Multi-Department Master Catalog & Nation-Scale Marketplace Architecture",
+        "categoryLabel": "Web & E-Commerce",
+        "statusLabel": "In Progress",
+        "summary": "An Ethiopia-wide multi-vendor, multi-department e-commerce marketplace featuring Amharic localization, regulatory alignment, and an engineered master catalog with executable validation rules.",
+        "problem": "Launching a national multi-department marketplace requires a conflict-free taxonomy, strict attribute bindings across hundreds of product types, and localized regulatory and linguistic compliance.",
+        "architecture": [
+          "Master catalog spanning 20 departments (CAT-01 to CAT-20), 129 L2 categories, 159 optional L3 categories, and 351 product types.",
+          "Engineered 388 unique attributes, 4,977 resolved attribute bindings, 181 brands, 130 tags, 81 collections, 204 RBAC rules, and 190 overlap pairs.",
+          "Phase 2 expansion (404 files) adding 272 keywords, 136 contextual synonyms, 1,562 translation entries, 334 external taxonomy mappings, and executable validation_rules.json.",
+          "Automated QA suite (run_phase2_tests.py) passing 15/15 validation tests and 10/10 mutation tests.",
+          "Full-platform build scope covering a 3-language storefront, vendor store isolation, Ethiopian payment/shipping integrations, offline POS/inventory, and Android/iOS apps."
+        ],
+        "impact": [
+          "Delivered Phase 1 (357 files) and Phase 2 (404 files) engineering packages with 100% automated QA pass rate.",
+          "Established a scalable taxonomy and validation foundation eliminating cross-department overlap across 190 overlap pairs."
+        ]
+      },
+      "cardRole": {
+        "ar": "مهندس النظم والبيانات",
+        "en": "Systems & Data Architect"
+      }
+    },
+    {
+      "id": "sentinelx",
+      "category": "security",
+      "status": "in_progress",
+      "year": "Nov 2026 – Present",
+      "role": {
+        "ar": "مهندس الأمن السيبراني والذكاء الاصطناعي والمزامنة",
+        "en": "Cybersecurity, ML & Distributed Sync Architect"
+      },
+      "image": "assets/projects/sentinelx/cover.jpg",
+      "gallery": [
+        {
+          "src": "assets/projects/sentinelx/01-sentinelx-soc-overview.png",
+          "caption": {
+            "ar": "SentinelX (لوحة تفاعلية ببيانات محاكاة) — Sentinelx Soc Overview",
+            "en": "SentinelX (Interactive Simulation Dashboard) — Sentinelx Soc Overview"
+          },
+          "width": 2400,
+          "height": 1500,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/sentinelx/02-sentinelx-dataset-catalog.png",
+          "caption": {
+            "ar": "SentinelX (لوحة تفاعلية ببيانات محاكاة) — Sentinelx Dataset Catalog",
+            "en": "SentinelX (Interactive Simulation Dashboard) — Sentinelx Dataset Catalog"
+          },
+          "width": 2400,
+          "height": 1500,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/sentinelx/03-sentinelx-data-quality.png",
+          "caption": {
+            "ar": "SentinelX (لوحة تفاعلية ببيانات محاكاة) — Sentinelx Data Quality",
+            "en": "SentinelX (Interactive Simulation Dashboard) — Sentinelx Data Quality"
+          },
+          "width": 2400,
+          "height": 1500,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/sentinelx/04-sentinelx-model-comparison.png",
+          "caption": {
+            "ar": "SentinelX (لوحة تفاعلية ببيانات محاكاة) — Sentinelx Model Comparison",
+            "en": "SentinelX (Interactive Simulation Dashboard) — Sentinelx Model Comparison"
+          },
+          "width": 2400,
+          "height": 1500,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/sentinelx/05-sentinelx-service-and-sync-health.png",
+          "caption": {
+            "ar": "SentinelX (لوحة تفاعلية ببيانات محاكاة) — Sentinelx Service And Sync Health",
+            "en": "SentinelX (Interactive Simulation Dashboard) — Sentinelx Service And Sync Health"
+          },
+          "width": 2400,
+          "height": 1500,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/sentinelx/06-sentinelx-local-sync-diagnostics.png",
+          "caption": {
+            "ar": "SentinelX (لوحة تفاعلية ببيانات محاكاة) — Sentinelx Local Sync Diagnostics",
+            "en": "SentinelX (Interactive Simulation Dashboard) — Sentinelx Local Sync Diagnostics"
+          },
+          "width": 2400,
+          "height": 1500,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/sentinelx/07-sentinelx-d01-analysis-simulation.png",
+          "caption": {
+            "ar": "SentinelX (لوحة تفاعلية ببيانات محاكاة) — Sentinelx D01 Analysis Simulation",
+            "en": "SentinelX (Interactive Simulation Dashboard) — Sentinelx D01 Analysis Simulation"
+          },
+          "width": 2400,
+          "height": 1500,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/sentinelx/08-sentinelx-d01-statistical-profile-simulation.png",
+          "caption": {
+            "ar": "SentinelX (لوحة تفاعلية ببيانات محاكاة) — Sentinelx D01 Statistical Profile Simulation",
+            "en": "SentinelX (Interactive Simulation Dashboard) — Sentinelx D01 Statistical Profile Simulation"
+          },
+          "width": 2400,
+          "height": 1500,
+          "kind": "screen",
+          "subgroup": "screenshots"
+        },
+        {
+          "src": "assets/projects/sentinelx/supplementary-diagrams-01-synclab-architecture.png",
+          "caption": {
+            "ar": "SyncLab (مخطط معماري مفاهيمي) — Synclab Architecture",
+            "en": "SyncLab (Conceptual Architecture Diagram) — Synclab Architecture"
+          },
+          "width": 2700,
+          "height": 1374,
+          "kind": "diagram",
+          "subgroup": "supplementary_diagrams"
+        },
+        {
+          "src": "assets/projects/sentinelx/supplementary-diagrams-02-synclab-sync-sequence.png",
+          "caption": {
+            "ar": "SyncLab (مخطط معماري مفاهيمي) — Synclab Sync Sequence",
+            "en": "SyncLab (Conceptual Architecture Diagram) — Synclab Sync Sequence"
+          },
+          "width": 2700,
+          "height": 1530,
+          "kind": "diagram",
+          "subgroup": "supplementary_diagrams"
+        },
+        {
+          "src": "assets/projects/sentinelx/supplementary-diagrams-03-synclab-conflict-resolution.png",
+          "caption": {
+            "ar": "SyncLab (مخطط معماري مفاهيمي) — Synclab Conflict Resolution",
+            "en": "SyncLab (Conceptual Architecture Diagram) — Synclab Conflict Resolution"
+          },
+          "width": 2700,
+          "height": 1011,
+          "kind": "diagram",
+          "subgroup": "supplementary_diagrams"
+        }
+      ],
+      "tech": [
+        "FastAPI",
+        "Flutter / Dart",
+        "XGBoost / Random Forest",
+        "PostgreSQL / SQLite",
+        "Zabbix / Wazuh / Cowrie",
+        "pfSense / iptables / n8n",
+        "WebSocket / UDP",
+        "Google Colab"
+      ],
+      "metrics": [
+        {
+          "value": "36",
+          "label": {
+            "ar": "مجموعة بيانات تدريبية",
+            "en": "Curated ML Dataset Groups"
+          }
+        },
+        {
+          "value": "4-Layer",
+          "label": {
+            "ar": "معمارية XDR ومراقبة",
+            "en": "Unified XDR Architecture"
+          }
+        },
+        {
+          "value": "6 OS",
+          "label": {
+            "ar": "منصات عبر Flutter",
+            "en": "Cross-Platform Flutter Targets"
+          }
+        }
+      ],
+      "ar": {
+        "title": "منصة SentinelX للأمن السيبراني والمزامنة الذكية (SyncLab)",
+        "subtitle": "كشف هجمات DDoS بالذكاء الاصطناعي، المراقبة الشبكية، والمزامنة الموزعة",
+        "categoryLabel": "الأمن السيبراني والمراقبة",
+        "statusLabel": "قيد التنفيذ",
+        "summary": "منصة أمن سيبراني ذكية لمراقبة الخوادم والشبكات وكشف هجمات حجب الخدمة (DDoS) بالزمن الحقيقي عبر التعلم الآلي (XGBoost / Random Forest)، مدمجة مع مختبر SyncLab للمزامنة الموزعة دون اتصال.",
+        "problem": "تحتاج فرق العمليات الأمنية إلى رصد مبكر ومفسّر للهجمات الشبكية مع استجابة تلقائية، بالتوازي مع بنية مزامنة موثوقة بين الأجهزة الطرفية والخوادم المركزية.",
+        "architecture": [
+          "تكامل مع Zabbix وWazuh وCowrie Honeypot وpfSense/iptables للحظر التلقائي وأتمتة الاستجابة عبر n8n.",
+          "محرك كشف وتفسير بالذكاء الاصطناعي (XDR / XAI) يعتمد على XGBoost وRandom Forest مع حزم بيانات تدريبية شاملة (D01–D20 و36 مجموعة بيانات في Colab).",
+          "نظام SentinelX SyncLab للمزامنة الموزعة دون اتصال بين تطبيقات Flutter/Sqflite وخادم FastAPI وPostgreSQL عبر WebSocket وUDP والتحكم التفاؤلي بالتزامن.",
+          "مخطط موحد من 4 طبقات: وكيل طرفي بـ Rust + eBPF/ETW، واتصال gRPC + mTLS + توقيع Ed25519، وتخزين ClickHouse/TimescaleDB، وواجهة ثنائية المستويات."
+        ],
+        "impact": [
+          "اكتمال البحث المعماري وبناء دفاتر بيانات Google Colab الشاملة مع التحقق الدقيق من الصفوف والأعمدة ومسارات الاستعادة.",
+          "توحيد قدرات الكشف الأمني والاستجابة الآلية والمزامنة متعددة المنصات (Web, Android, iOS, Windows, macOS, Linux) في هندسة واحدة."
+        ]
+      },
+      "en": {
+        "title": "SentinelX — Cybersecurity, Observability & SyncLab",
+        "subtitle": "Real-Time ML DDoS Detection, XDR Observability & Offline-First Sync",
+        "categoryLabel": "Cybersecurity & Observability",
+        "statusLabel": "In Progress",
+        "summary": "An intelligent cybersecurity and server/network observability platform for real-time DDoS detection using XGBoost and Random Forest, unified with SentinelX SyncLab for distributed offline-first synchronization.",
+        "problem": "SecOps teams need early, explainable threat detection with automated containment alongside resilient, conflict-safe synchronization across distributed edge clients.",
+        "architecture": [
+          "Integrated observability and automated blocking stack combining Zabbix, Wazuh, Cowrie Honeypot, pfSense/iptables, and n8n automation.",
+          "XDR & Explainable AI (XAI) detection pipeline powered by XGBoost/Random Forest and curated Colab dataset suites (D01–D20 and 36-group archive V3).",
+          "SentinelX SyncLab providing distributed offline-first sync across Flutter/Sqflite, FastAPI, PostgreSQL, SQLite, WebSocket, UDP, and optimistic concurrency control.",
+          "4-layer unified XDR blueprint: Rust + eBPF/ETW edge agent, gRPC + mTLS + Ed25519 command signing, ClickHouse/TimescaleDB, and Dual-Tier Executive/SecOps UI."
+        ],
+        "impact": [
+          "Completed core architectural research and automated dataset ingestion/accounting notebooks across 36 dataset groups.",
+          "Unified SecOps visibility, automated firewall containment, and 6-platform Flutter sync under one cohesive architecture."
+        ]
+      },
+      "cardRole": {
+        "ar": "مهندس الأمن والذكاء",
+        "en": "Security & ML Architect"
+      }
+    },
+    {
+      "id": "nes-cognitive-robotics",
+      "category": "ai",
+      "status": "rd",
+      "year": "2026 – Present",
+      "role": {
+        "ar": "مهندس الذكاء الاصطناعي والأنظمة المدمجة والروبوتات",
+        "en": "Cognitive AI, Audio & Robotics R&D Lead"
+      },
+      "image": "assets/projects/nes-cognitive-robotics/cover.jpg",
+      "gallery": [
+        {
+          "src": "assets/projects/nes-cognitive-robotics/01-nes-next-v7-1-overview.png",
+          "caption": {
+            "ar": "NES NEXT V7.1 — النظرة العامة وبوابة المعرفة المحلية",
+            "en": "NES NEXT V7.1 — Overview & Local Knowledge Gateway"
+          },
+          "width": 1600,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/nes-cognitive-robotics/02-nes-next-v7-1-chat.png",
+          "caption": {
+            "ar": "NES NEXT V7.1 — واجهة المحادثة المعرفية (تشغيل محلي)",
+            "en": "NES NEXT V7.1 — Cognitive Chat Interface (Local Fallback)"
+          },
+          "width": 1600,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/nes-cognitive-robotics/03-nes-next-v7-1-documents-archive.png",
+          "caption": {
+            "ar": "NES NEXT V7.1 — إدارة الوثائق والأرشيف المعرفي",
+            "en": "NES NEXT V7.1 — Documents & Knowledge Archive"
+          },
+          "width": 1600,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/nes-cognitive-robotics/04-aion-live-v2-voice-ui.png",
+          "caption": {
+            "ar": "AION Live V2 — واجهة التفاعل الصوتي (عرض واجهة محلي)",
+            "en": "AION Live V2 — Voice Interaction UI (Local Render)"
+          },
+          "width": 1600,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/nes-cognitive-robotics/05-speaker-lab-analysis-dashboard.png",
+          "caption": {
+            "ar": "Speaker Intelligence Lab — لوحة التحليل الصوتي (نموذج واجهة)",
+            "en": "Speaker Intelligence Lab — Audio Analysis Dashboard (UI Render)"
+          },
+          "width": 1600,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/nes-cognitive-robotics/06-xterasys-robotics-control-center.png",
+          "caption": {
+            "ar": "Xterasys Robotics — مركز التحكم بالروبوتات (نموذج تفاعلي)",
+            "en": "Xterasys Robotics — Robotics Control Center (Interactive Demo)"
+          },
+          "width": 1600,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/nes-cognitive-robotics/07-xterasys-robotics-engineering-lab.png",
+          "caption": {
+            "ar": "Xterasys Robotics — الهندسة والمختبر (بيانات تجريبية)",
+            "en": "Xterasys Robotics — Engineering & Lab (Demo Data)"
+          },
+          "width": 1600,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": ""
+        },
+        {
+          "src": "assets/projects/nes-cognitive-robotics/08-nes-next-v7-1-knowledge-search.png",
+          "caption": {
+            "ar": "NES NEXT V7.1 — البحث الهجين في قاعدة المعرفة",
+            "en": "NES NEXT V7.1 — Hybrid Knowledge Base Search"
+          },
+          "width": 1600,
+          "height": 1000,
+          "kind": "screen",
+          "subgroup": ""
+        }
+      ],
+      "tech": [
+        "RAG / BM25 / RRF",
+        "SQLite FTS5",
+        "ONNX Runtime / Sherpa-ONNX",
+        "Whisper.cpp",
+        "Gemini Live API",
+        "Node.js",
+        "ESP32 / FreeRTOS / BLE",
+        "Three.js"
+      ],
+      "metrics": [
+        {
+          "value": "BM25+RRF",
+          "label": {
+            "ar": "بحث معرفي هجين وFTS5",
+            "en": "Hybrid RAG & SQLite FTS5"
+          }
+        },
+        {
+          "value": "Local",
+          "label": {
+            "ar": "صوت محلي Whisper/ONNX",
+            "en": "Offline Whisper & ONNX Audio"
+          }
+        },
+        {
+          "value": "ESP32",
+          "label": {
+            "ar": "روبوتات FreeRTOS وAION",
+            "en": "FreeRTOS, BLE & AION Server"
+          }
+        }
+      ],
+      "ar": {
+        "title": "منظومة NES للذكاء المعرفي والصوتيات والروبوتات",
+        "subtitle": "تكامل NES NEXT وSpeaker Intelligence Lab وNES Robotics مع خادم الروبوت AION",
+        "categoryLabel": "الذكاء الاصطناعي والروبوتات",
+        "statusLabel": "بحث وتطوير (R&D)",
+        "summary": "مبادرة بحث وتطوير متقدمة تدمج البحث المعرفي (RAG)، ومعالجة الصوت المحلية، والروبوتات والأنظمة المدمجة (ESP32) بالتكامل مع خادم الروبوت التفاعلي AION للمؤتمرات والفعاليات.",
+        "problem": "الاعتماد الكامل على السحابة في معالجة الصوت والبحث المعرفي يرفع زمن الاستجابة، بينما تتطلب الروبوتات التفاعلية ذاكرة هوية مستمرة وتكاملًا سلسًا بين العتاد والذكاء الاصطناعي.",
+        "architecture": [
+          "محرك NES NEXT للبحث المعرفي الهجين (BM25 / RRF) وتضمينات المتجهات مع فهرسة SQLite FTS5.",
+          "مختبر NES Speaker Intelligence Lab لمعالجة الصوت محليًا عبر ONNX Runtime وSherpa-ONNX وWhisper.cpp وكشف النشاط الصوتي (VAD) وتمييز المتحدثين.",
+          "قسم NES Robotics المبني على ESP32 وESP32-CAM وFreeRTOS وThree.js وWebSocket وBLE (إلى جانب أعمال ATmega328P وMPU6050).",
+          "خادم الروبوت AION-PRODUCTION-UNIFIED بـ Node.js وGemini Live API مع ربط الهوية بأثر رجعي والتعرف التلقائي على الزوار والعارضين."
+        ],
+        "impact": [
+          "بناء منظومة معرفية وصوتية تعمل محليًا بزمن استجابة منخفض ودون اعتماد حصري على الاتصال السحابي.",
+          "توفير بنية تفاعلية متكاملة للروبوتات الذكية تجمع بين الرؤية، والصوت، والذاكرة السياقية في الفعاليات والمؤتمرات."
+        ]
+      },
+      "en": {
+        "title": "NES Cognitive AI, Voice & Robotics Ecosystem",
+        "subtitle": "Unifying NES NEXT (RAG), Speaker Intelligence Lab, NES Robotics & AION",
+        "categoryLabel": "Applied AI & Robotics",
+        "statusLabel": "R&D",
+        "summary": "An integrated R&D ecosystem combining hybrid RAG search (NES NEXT), local speech intelligence, and embedded robotics (ESP32) alongside the AION conversational conference robot server.",
+        "problem": "Purely cloud-dependent voice and retrieval pipelines introduce latency, while interactive event robots require persistent person-identity memory and tight hardware-AI coordination.",
+        "architecture": [
+          "NES NEXT cognitive retrieval engine combining RAG, hybrid search (BM25 / RRF), vector embeddings, and SQLite FTS5.",
+          "NES Speaker Intelligence Lab running local speech pipelines via ONNX Runtime, Sherpa-ONNX, Whisper.cpp, VAD, and speaker diarization.",
+          "NES Robotics hardware/telemetry stack built with ESP32, ESP32-CAM, FreeRTOS, Three.js, WebSocket, and BLE (complementing ATmega328P & MPU6050 telemetry).",
+          "AION Robot Server (Node.js + Gemini Live API) featuring retroactive session identity linking, automatic person recognition, and event visitor tracking."
+        ],
+        "impact": [
+          "Demonstrated low-latency local voice and hybrid knowledge retrieval capabilities independent of cloud round-trips.",
+          "Bridged embedded telemetry, 3D visualization, and conversational AI memory for live conference environments."
+        ]
+      },
+      "cardRole": {
+        "ar": "مهندس الذكاء والروبوتات",
+        "en": "AI & Robotics R&D Lead"
+      }
+    }
+  ],
+  "additionalTools": [
+    {
+      "id": "aion-robot-server",
+      "domain": "ai",
+      "title": {
+        "ar": "خادم الروبوت التفاعلي AION للمؤتمرات",
+        "en": "AION Conversational Event Robot Server"
+      },
+      "description": {
+        "ar": "خادم Node.js موحد يعمل بواجهة Gemini Live API للتفاعل الصوتي في المعارض والمؤتمرات مع ربط الهوية بأثر رجعي وتعقب الزوار والعارضين.",
+        "en": "Unified Node.js server powered by Gemini Live API for conference robotics with retroactive session identity linking and visitor/exhibitor tracking."
+      },
+      "tech": [
+        "Node.js",
+        "Gemini Live API",
+        "Session Identity Memory",
+        "WebSocket"
+      ]
+    },
+    {
+      "id": "sentinelx-colab-datasets",
+      "domain": "ai",
+      "title": {
+        "ar": "حزمة دفاتر بيانات SentinelX والاستعادة الآلية",
+        "en": "SentinelX Colab Dataset Accounting & Recovery Suite"
+      },
+      "description": {
+        "ar": "دفاتر Google Colab آلية تغطي 36 مجموعة بيانات سيبرانية (D01–D20 ومسارات ALT01–ALT03) لفك الضغط المتكرر وإحصاء الصفوف والأعمدة والبايت بدقة.",
+        "en": "Automated Google Colab notebooks covering 36 cybersecurity dataset groups (D01–D20 & ALT01–ALT03 recovery) with recursive archive extraction and exact row/byte accounting."
+      },
+      "tech": [
+        "Python",
+        "Google Colab",
+        "Pandas",
+        "Parquet / JSONL / SQLite"
+      ]
+    },
+    {
+      "id": "nes-speaker-intelligence",
+      "domain": "ai",
+      "title": {
+        "ar": "مختبر معالجة الصوت المحلي وتمييز المتحدثين",
+        "en": "NES Speaker Intelligence Local Audio Lab"
+      },
+      "description": {
+        "ar": "خط معالجة صوتية يعمل دون اتصال يجمع بين التفريغ الصوتي وكشف النشاط الصوتي (VAD) وتمييز المتحدثين بزمن استجابة منخفض.",
+        "en": "Offline local speech intelligence pipeline combining transcription, Voice Activity Detection (VAD), and speaker diarization with low latency."
+      },
+      "tech": [
+        "Whisper.cpp",
+        "Sherpa-ONNX",
+        "ONNX Runtime",
+        "Python"
+      ]
+    },
+    {
+      "id": "nes-next-hybrid-rag",
+      "domain": "ai",
+      "title": {
+        "ar": "محرك البحث المعرفي الهجين NES NEXT (RAG)",
+        "en": "NES NEXT Hybrid RAG Retrieval Prototype"
+      },
+      "description": {
+        "ar": "محرك استرجاع معرفي محلي يدمج البحث النصي الدقيق BM25 عبر SQLite FTS5 مع تضمينات المتجهات باستخدام دمج الترتيب العكسي (RRF).",
+        "en": "Local cognitive retrieval prototype fusing BM25 lexical search over SQLite FTS5 with vector embeddings via Reciprocal Rank Fusion (RRF)."
+      },
+      "tech": [
+        "Python",
+        "SQLite FTS5",
+        "BM25 / RRF",
+        "Vector Embeddings"
+      ]
+    },
+    {
+      "id": "mrasim-zero-mysql",
+      "domain": "finance",
+      "title": {
+        "ar": "محرك مراسيم المالي بلا قواعد بيانات (Zero-MySQL)",
+        "en": "MRASIM Zero-MySQL Multi-Currency JSON Engine"
+      },
+      "description": {
+        "ar": "نسخة استضافة مشتركة خفيفة (Hostinger) تدير 66 جدولًا بصيغة JSON وأربع عملات مع نقطة فحص صحة API وأربع بوابات للويب والهاتف.",
+        "en": "Lightweight shared-hosting PHP edition powering 66 JSON flat-file tables, 4-currency formatting, /api/v1/health diagnostics, and 4 web/mobile entry points."
+      },
+      "tech": [
+        "PHP 8.3+",
+        "JSON Flat-File DB",
+        "REST API",
+        "Multi-Currency RTL/BiDi"
+      ]
+    },
+    {
+      "id": "double-entry-payroll-utility",
+      "domain": "finance",
+      "title": {
+        "ar": "أداة التحقق المحاسبي بالقيد المزدوج والرواتب",
+        "en": "Double-Entry Ledger & Payroll Reconciliation Utility"
+      },
+      "description": {
+        "ar": "نموذج برمجي لمراجعة توازن ميزان المراجعة وحساب قيود الرواتب والاستقطاعات وتسوية المحافظ متعددة العملات قبل الترحيل النهائي.",
+        "en": "Financial verification prototype checking trial-balance parity, payroll accounting deductions, and multi-wallet reconciliations prior to ledger posting."
+      },
+      "tech": [
+        "C# / .NET 8",
+        "SQLite",
+        "Double-Entry Rules",
+        "Payroll Accounting"
+      ]
+    },
+    {
+      "id": "mutaz-catalog-qa-harness",
+      "domain": "devtools",
+      "title": {
+        "ar": "منصة اختبارات الجودة والطفرة لكتالوج معتز",
+        "en": "ALMUTAZ Catalog QA & Mutation Test Harness"
+      },
+      "description": {
+        "ar": "أداة اختبار آلي بلغة Python تنفذ 15 اختبار تحقق من المخطط و10 اختبارات طفرة على 404 ملفات لضمان خلو التصنيفات والسمات من التضارب.",
+        "en": "Automated Python test runner (run_phase2_tests.py) executing 15 schema validation checks and 10 mutation tests across 404 master catalog files."
+      },
+      "tech": [
+        "Python",
+        "JSON Schema",
+        "Mutation Testing",
+        "Automated QA"
+      ]
+    },
+    {
+      "id": "w3c-design-token-compiler",
+      "domain": "devtools",
+      "title": {
+        "ar": "مجمّع رموز التصميم القياسية (W3C Design Tokens)",
+        "en": "Multi-Theme W3C Design Token System"
+      },
+      "description": {
+        "ar": "بنية رموز تصميم موحدة تحول ملفات JSON إلى سمات واجهات متعددة (Luminous Quiet Luxury وEmerald & Gold) مع دعم كامل لـ RTL/BiDi.",
+        "en": "Unified W3C Design Tokens JSON architecture generating multi-theme CSS palettes (Luminous Quiet Luxury & Emerald & Gold) with full RTL/BiDi support."
+      },
+      "tech": [
+        "W3C Design Tokens",
+        "CSS Custom Properties",
+        "RTL / BiDi",
+        "HTML5 / JS"
+      ]
+    },
+    {
+      "id": "outbox-cdc-sync-lab",
+      "domain": "automation",
+      "title": {
+        "ar": "محاكي المزامنة دون اتصال (Outbox/Inbox CDC)",
+        "en": "Offline-First Outbox/Inbox Sync Simulator"
+      },
+      "description": {
+        "ar": "بيئة تجريبية لاختبار إعادة تشغيل طوابير المزامنة المحلية والتحكم التفاؤلي بالتزامن وحل التعارضات بين SQLite وPostgreSQL.",
+        "en": "Distributed sync testbed validating local queue replay, optimistic concurrency control, and conflict resolution between SQLite edge nodes and PostgreSQL."
+      },
+      "tech": [
+        "FastAPI",
+        "SQLite / PostgreSQL",
+        "WebSocket / UDP",
+        "Outbox/Inbox Pattern"
+      ]
+    },
+    {
+      "id": "iot-esp32-telemetry-hub",
+      "domain": "automation",
+      "title": {
+        "ar": "لوحة قياس الروبوتات وحساسات ESP32 والـ BLE",
+        "en": "ESP32, MPU6050 & BLE Real-Time Telemetry Hub"
+      },
+      "description": {
+        "ar": "نظام مراقبة حي يربط متحكمات ESP32 وATmega328P وحساسات الحركة MPU6050 ومنارات البلوتوث بواجهة عرض ثلاثية الأبعاد عبر WebSocket.",
+        "en": "Real-time telemetry dashboard streaming ESP32, ATmega328P, MPU6050 kinematics, and Bluetooth Beacon states to a live 3D Three.js viewer over WebSocket and BLE."
+      },
+      "tech": [
+        "ESP32 / ATmega328P",
+        "MPU6050 / BLE",
+        "Three.js",
+        "WebSocket"
+      ]
+    }
+  ]
+}
