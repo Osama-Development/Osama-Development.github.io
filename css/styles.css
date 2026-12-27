@@ -5101,3 +5101,303 @@ html[lang="en"] .stat-eyebrow {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.mobile-menu-btn {
+  display: none;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  justify-content: center;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  color: var(--ink-primary);
+  flex-shrink: 0;
+}
+
+.mobile-menu-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.mobile-dock-backdrop {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  html {
+    font-size: 13px;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .site-header {
+    inset-inline-start: 0;
+    padding-inline: 12px;
+    gap: 8px;
+  }
+
+  .header-start {
+    gap: 8px;
+    overflow: hidden;
+  }
+
+  .header-owner-name {
+    font-size: 0.86rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .header-sep,
+  .header-section-indicator {
+    display: none;
+  }
+
+  .header-end {
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .header-btn {
+    height: 32px;
+    padding-inline: 8px;
+    font-size: 0.74rem;
+    gap: 5px;
+  }
+
+  .header-cv-btn span {
+    display: none;
+  }
+
+  .side-dock {
+    width: 240px;
+    align-items: stretch;
+    padding: 14px 12px 18px;
+    z-index: 70;
+    transform: translateX(105%);
+    transition: transform 0.28s var(--ease-architect);
+  }
+
+  html[dir="ltr"] .side-dock {
+    transform: translateX(-105%);
+  }
+
+  body.mobile-dock-open .side-dock {
+    transform: translateX(0);
+  }
+
+  .dock-brand.dock-link {
+    width: 100%;
+    height: 44px;
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+
+  .dock-nav {
+    padding-inline: 0;
+    gap: 6px;
+    align-items: stretch;
+    overflow-y: auto;
+  }
+
+  .dock-nav .dock-link,
+  .dock-footer .dock-action-btn {
+    width: 100%;
+    height: 42px;
+    justify-content: flex-start;
+    gap: 12px;
+    padding-inline: 12px;
+  }
+
+  .dock-nav .dock-link::before {
+    inset-inline-start: 0;
+  }
+
+  .dock-footer {
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .dock-tooltip {
+    position: static;
+    transform: none;
+    opacity: 1;
+    pointer-events: auto;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    font-size: 0.86rem;
+    color: inherit;
+  }
+
+  html[dir="rtl"] .dock-tooltip {
+    transform: none;
+  }
+
+  .mobile-dock-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 65;
+    background: rgba(2, 6, 23, 0.56);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.24s ease;
+  }
+
+  body.mobile-dock-open .mobile-dock-backdrop {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .side-rail {
+    display: flex;
+    inset-inline-end: 6px;
+    padding: 7px 3px;
+    gap: 7px;
+    border-radius: 999px;
+    background: rgba(7, 12, 24, 0.72);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 38;
+  }
+
+  .rail-dot {
+    width: 16px;
+    height: 16px;
+  }
+
+  .rail-pip {
+    width: 6px;
+    height: 6px;
+  }
+
+  .rail-dot.active .rail-pip {
+    width: 6px;
+    height: 16px;
+  }
+
+  .page-main {
+    inset-inline-start: 0;
+  }
+
+  .stage-section {
+    padding-block: 16px 32px;
+    padding-inline-start: 14px;
+    padding-inline-end: 34px;
+  }
+
+  .hero-grid,
+  .about-grid,
+  .experience-layout,
+  .dual-insights-grid,
+  .academic-grid,
+  .qualifications-grid,
+  .skills-tier1-grid,
+  .contact-grid,
+  .awards-list,
+  .tier2-practices-grid,
+  .insight-grid,
+  .projects-grid,
+  .competencies-grid,
+  .achievements-grid,
+  .tools-grid,
+  .methodologies-grid,
+  .skills-tier3-grid,
+  .certs-cat-grid,
+  .courses-mini-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .projects-grid > .project-card,
+  .competencies-grid > .competency-card,
+  .achievements-grid > .achievement-item,
+  .tools-grid > .tool-card,
+  .methodologies-grid > .methodology-card,
+  .skills-tier3-grid > .skill-tier-card,
+  .certs-cat-grid > .cert-cat-card,
+  .courses-mini-grid > .course-mini-card,
+  .projects-grid > .project-card:last-child:nth-child(3n + 1),
+  .projects-grid > .project-card:nth-last-child(2):nth-child(3n + 1),
+  .projects-grid > .project-card:last-child:nth-child(3n + 2),
+  .competencies-grid > .competency-card:last-child:nth-child(3n + 1),
+  .competencies-grid > .competency-card:nth-last-child(2):nth-child(3n + 1),
+  .competencies-grid > .competency-card:last-child:nth-child(3n + 2),
+  .achievements-grid > .achievement-item:last-child:nth-child(3n + 1),
+  .achievements-grid > .achievement-item:nth-last-child(2):nth-child(3n + 1),
+  .achievements-grid > .achievement-item:last-child:nth-child(3n + 2),
+  .tools-grid > .tool-card:last-child:nth-child(3n + 1),
+  .tools-grid > .tool-card:nth-last-child(2):nth-child(3n + 1),
+  .tools-grid > .tool-card:last-child:nth-child(3n + 2),
+  .methodologies-grid > .methodology-card:last-child:nth-child(3n + 1),
+  .methodologies-grid > .methodology-card:nth-last-child(2):nth-child(3n + 1),
+  .methodologies-grid > .methodology-card:last-child:nth-child(3n + 2),
+  .skills-tier3-grid > .skill-tier-card:last-child:nth-child(3n + 1),
+  .skills-tier3-grid > .skill-tier-card:nth-last-child(2):nth-child(3n + 1),
+  .skills-tier3-grid > .skill-tier-card:last-child:nth-child(3n + 2),
+  .certs-cat-grid > .cert-cat-card:last-child:nth-child(3n + 1),
+  .certs-cat-grid > .cert-cat-card:nth-last-child(2):nth-child(3n + 1),
+  .certs-cat-grid > .cert-cat-card:last-child:nth-child(3n + 2),
+  .courses-mini-grid > .course-mini-card:last-child:nth-child(3n + 1),
+  .courses-mini-grid > .course-mini-card:nth-last-child(2):nth-child(3n + 1),
+  .courses-mini-grid > .course-mini-card:last-child:nth-child(3n + 2),
+  .academic-card.academic-card-wide,
+  .qual-full-span,
+  .award-row:last-child:nth-child(odd),
+  .tier2-practices-grid li:last-child:nth-child(odd),
+  .insight-item:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+
+  .projects-grid > .project-card:last-child:nth-child(3n + 1) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .projects-grid > .project-card:last-child:nth-child(3n + 1) .project-thumb {
+    min-height: 190px;
+    height: auto;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .hero-name {
+    font-size: 1.85rem;
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+  }
+
+  .architect-frame {
+    max-width: 100%;
+  }
+
+  .section-title {
+    font-size: 1.55rem;
+  }
+
+  .competency-card h3 {
+    min-height: auto;
+  }
+
+  .modal-dialog,
+  .project-modal-dialog,
+  .cv-dialog {
+    width: calc(100vw - 16px);
+    max-height: 92vh;
+  }
+
+  .modal-body-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

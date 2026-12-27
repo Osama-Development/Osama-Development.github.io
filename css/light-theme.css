@@ -1401,3 +1401,24 @@ html[data-theme="light"] #modalMainImg,
 html[data-theme="light"] .modal-stage-media img {
   background: #F1F5F9;
 }
+
+html[data-theme="light"] .mobile-menu-btn {
+  background: #F8FAFC;
+  border-color: rgba(15, 23, 42, 0.16);
+  color: #0F172A;
+}
+
+@media (max-width: 860px) {
+  html[data-theme="light"] .side-rail {
+    background: rgba(255, 255, 255, 0.86);
+    border-color: rgba(15, 23, 42, 0.14);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.1);
+  }
+
+  html[data-theme="light"] .dock-tooltip {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    color: inherit;
+  }
+}

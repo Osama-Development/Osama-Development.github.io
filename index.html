@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=1240" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>أسامة مصطفى دماج — مهندس برمجيات ومحلل ومصمم نظم</title>
   <meta name="description" content="الملف الهندسي التنفيذي لأسامة مصطفى حميد عبدالوهاب دماج — مهندس برمجيات أول، معماري أنظمة مؤسسية، وأنظمة ERP والذكاء الاصطناعي والأمن السيبراني." />
   <meta name="theme-color" content="#F3F6FB" />
@@ -27,9 +27,9 @@
   </div>
 
   
-  <aside class="side-dock" aria-label="التنقل الرئيسي">
+  <aside id="sideDock" class="side-dock" aria-label="التنقل الرئيسي">
     <a href="#hero" class="dock-brand dock-link" data-section="hero" aria-label="العودة للرئيسية">
-      <span class="dock-monogram ltr-iso">OD</span>
+      <span class="dock-monogram ltr-iso">OMD</span>
       <span class="dock-brand-ring" aria-hidden="true"></span>
     </a>
 
@@ -119,9 +119,12 @@
     </div>
   </aside>
 
+  <div id="mobileDockBackdrop" class="mobile-dock-backdrop" aria-hidden="true"></div>
+
   
   <header id="siteHeader" class="site-header">
     <div class="header-start">
+      <button type="button" id="mobileMenuBtn" class="header-btn mobile-menu-btn" aria-label="القائمة" aria-expanded="false" aria-controls="sideDock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" /></svg></button>
       <span id="headerOwnerName" class="header-owner-name">أسامة مصطفى دماج</span>
       <span class="header-sep" aria-hidden="true">/</span>
       <span class="header-section-indicator">

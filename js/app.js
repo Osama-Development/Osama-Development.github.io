@@ -1482,6 +1482,37 @@
     });
   }
 
+  
+  function setupMobileDrawer() {
+    const menuBtn = $('mobileMenuBtn');
+    const backdrop = $('mobileDockBackdrop');
+    const dock = $('sideDock');
+    if (!menuBtn || !dock) return;
+
+    const closeDrawer = () => {
+      document.body.classList.remove('mobile-dock-open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    };
+
+    const toggleDrawer = () => {
+      const isOpen = document.body.classList.toggle('mobile-dock-open');
+      menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    };
+
+    menuBtn.addEventListener('click', toggleDrawer);
+    if (backdrop) backdrop.addEventListener('click', closeDrawer);
+    dock.addEventListener('click', (e) => {
+      if (e.target.closest('.dock-link, .dock-action-btn')) {
+        closeDrawer();
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && document.body.classList.contains('mobile-dock-open')) {
+        closeDrawer();
+      }
+    });
+  }
+
   async function init() {
     try {
       const res = await fetch('data/portfolio.json', { cache: 'no-store' });
@@ -1499,6 +1530,7 @@
       }
       renderAll();
       bindEvents();
+    setupMobileDrawer();
 
       state.stage = new window.GuidedStageEngine({
         onSectionChange(sectionId) {
