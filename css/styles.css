@@ -5483,3 +5483,10 @@ html[lang="en"] .stat-eyebrow {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+@media (max-width: 860px) {
+  .modal-gallery-pane {
+    position: static;
+    top: auto;
+  }
+}
