@@ -49,7 +49,7 @@
       'tools.kicker': 'محفظة الأعمال الإضافية (+30 أداة ونموذج)',
       'tools.title': 'مختبر الأدوات والنماذج البرمجية',
       'tools.subtitle':
-        'مجموعة مختارة من الأدوات الهندسية والنماذج البرمجية في الذكاء الاصطناعي والأنظمة المالية والأتمتة.',
+        'مجموعة مختارة من الأدوات والنماذج البرمجية التي طوّرتها في مجالات الذكاء الاصطناعي والأنظمة المالية وأتمتة العمليات.',
       'tools.all': 'الكل',
       'contact.kicker': 'ابدأ مشروعًا أو تواصل للتوظيف',
       'contact.title': 'لنبنِ منظومة هندسية متكاملة',
@@ -71,7 +71,7 @@
       'contact.copied': 'تم النسخ إلى الحافظة',
       'contact.fillAll': 'يرجى تعبئة جميع الحقول المطلوبة.',
       'contact.openedMail': 'تم تجهيز الرسالة وفتح تطبيق البريد الإلكتروني.',
-      'footer.built': 'مصمم بدقة معمارية عالية',
+      'footer.built': 'هندسة النظم وتطوير البرمجيات',
       'modal.role': 'الدور الهندسي:',
       'modal.overview': 'الملخص التنفيذي ونطاق النظام',
       'modal.problem': 'التحدي الهندسي',
@@ -130,7 +130,7 @@
       'tools.kicker': 'Additional Engineering Lab (30+ Tools & Prototypes)',
       'tools.title': 'Software Tools & Prototypes Lab',
       'tools.subtitle':
-        'Selected engineering tools and software prototypes across applied AI, financial systems, and automation.',
+        'A selection of software tools and prototypes I developed in applied AI, financial systems, and process automation.',
       'tools.all': 'All',
       'contact.kicker': 'Hiring & Architecture Consulting',
       'contact.title': 'Let’s Engineer Something Enduring',
@@ -152,7 +152,7 @@
       'contact.copied': 'Copied to clipboard',
       'contact.fillAll': 'Please fill in all required fields.',
       'contact.openedMail': 'Message composed — opening your email client.',
-      'footer.built': 'Engineered with architectural precision',
+      'footer.built': 'Systems Engineering & Software Development',
       'modal.role': 'Engineering Role:',
       'modal.overview': 'Executive Overview & Scope',
       'modal.problem': 'Engineering Challenge',
@@ -1543,7 +1543,7 @@
       });
     } catch (err) {
       console.error('Portfolio initialization error:', err);
-      showToast('Failed to load data/portfolio.json');
+      showToast('Unable to load content. Please refresh the page.');
     }
   }
 

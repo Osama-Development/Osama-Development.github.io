@@ -1755,8 +1755,8 @@
         {
           "src": "assets/projects/mrasim-erp/02-golden-local-web-01-public-home.png",
           "caption": {
-            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Public Home",
-            "en": "MRASIM (Golden Local Web) — Public Home"
+            "ar": "مراسم (تطبيق الويب) — Public Home",
+            "en": "MRASIM Web — Public Home"
           },
           "width": 1440,
           "height": 900,
@@ -1766,8 +1766,8 @@
         {
           "src": "assets/projects/mrasim-erp/02-golden-local-web-02-hall-catalog.png",
           "caption": {
-            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Hall Catalog",
-            "en": "MRASIM (Golden Local Web) — Hall Catalog"
+            "ar": "مراسم (تطبيق الويب) — Hall Catalog",
+            "en": "MRASIM Web — Hall Catalog"
           },
           "width": 1440,
           "height": 900,
@@ -1777,8 +1777,8 @@
         {
           "src": "assets/projects/mrasim-erp/02-golden-local-web-03-hall-detail.png",
           "caption": {
-            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Hall Detail",
-            "en": "MRASIM (Golden Local Web) — Hall Detail"
+            "ar": "مراسم (تطبيق الويب) — Hall Detail",
+            "en": "MRASIM Web — Hall Detail"
           },
           "width": 1440,
           "height": 900,
@@ -1788,8 +1788,8 @@
         {
           "src": "assets/projects/mrasim-erp/02-golden-local-web-04-client-request.png",
           "caption": {
-            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Client Request",
-            "en": "MRASIM (Golden Local Web) — Client Request"
+            "ar": "مراسم (تطبيق الويب) — Client Request",
+            "en": "MRASIM Web — Client Request"
           },
           "width": 1440,
           "height": 900,
@@ -1799,8 +1799,8 @@
         {
           "src": "assets/projects/mrasim-erp/02-golden-local-web-05-supplier-orders.png",
           "caption": {
-            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Supplier Orders",
-            "en": "MRASIM (Golden Local Web) — Supplier Orders"
+            "ar": "مراسم (تطبيق الويب) — Supplier Orders",
+            "en": "MRASIM Web — Supplier Orders"
           },
           "width": 1440,
           "height": 900,
@@ -1810,8 +1810,8 @@
         {
           "src": "assets/projects/mrasim-erp/02-golden-local-web-06-mobile-request.png",
           "caption": {
-            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Mobile Request",
-            "en": "MRASIM (Golden Local Web) — Mobile Request"
+            "ar": "مراسم (تطبيق الويب) — Mobile Request",
+            "en": "MRASIM Web — Mobile Request"
           },
           "width": 1080,
           "height": 2400,
@@ -1821,8 +1821,8 @@
         {
           "src": "assets/projects/mrasim-erp/02-golden-local-web-07-mobile-supplier.png",
           "caption": {
-            "ar": "مراسم (نسخة الويب المحلية الذهبية) — Mobile Supplier",
-            "en": "MRASIM (Golden Local Web) — Mobile Supplier"
+            "ar": "مراسم (تطبيق الويب) — Mobile Supplier",
+            "en": "MRASIM Web — Mobile Supplier"
           },
           "width": 1080,
           "height": 2400,
@@ -2530,8 +2530,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-01-setup-owner.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Setup Owner",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Setup Owner"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Setup Owner",
+            "en": "NES DebtLedger (Android) — Setup Owner"
           },
           "width": 320,
           "height": 640,
@@ -2541,8 +2541,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-02-setup-backup.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Setup Backup",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Setup Backup"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Setup Backup",
+            "en": "NES DebtLedger (Android) — Setup Backup"
           },
           "width": 320,
           "height": 640,
@@ -2552,8 +2552,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-03-setup-currency.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Setup Currency",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Setup Currency"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Setup Currency",
+            "en": "NES DebtLedger (Android) — Setup Currency"
           },
           "width": 320,
           "height": 640,
@@ -2563,8 +2563,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-04-login.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Login",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Login"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Login",
+            "en": "NES DebtLedger (Android) — Login"
           },
           "width": 320,
           "height": 640,
@@ -2574,8 +2574,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-05-home.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Home",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Home"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Home",
+            "en": "NES DebtLedger (Android) — Home"
           },
           "width": 320,
           "height": 640,
@@ -2585,8 +2585,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-06-home-expanded.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Home Expanded",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Home Expanded"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Home Expanded",
+            "en": "NES DebtLedger (Android) — Home Expanded"
           },
           "width": 320,
           "height": 640,
@@ -2596,8 +2596,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-07-add-account.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Add Account",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Add Account"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Add Account",
+            "en": "NES DebtLedger (Android) — Add Account"
           },
           "width": 320,
           "height": 640,
@@ -2607,8 +2607,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-08-unified-entry.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Unified Entry",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Unified Entry"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Unified Entry",
+            "en": "NES DebtLedger (Android) — Unified Entry"
           },
           "width": 320,
           "height": 640,
@@ -2618,8 +2618,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-09-entry-advanced.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Entry Advanced",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Entry Advanced"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Entry Advanced",
+            "en": "NES DebtLedger (Android) — Entry Advanced"
           },
           "width": 320,
           "height": 640,
@@ -2629,8 +2629,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-10-main-menu.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Main Menu",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Main Menu"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Main Menu",
+            "en": "NES DebtLedger (Android) — Main Menu"
           },
           "width": 320,
           "height": 640,
@@ -2640,8 +2640,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-11-account-ledger.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Account Ledger",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Account Ledger"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Account Ledger",
+            "en": "NES DebtLedger (Android) — Account Ledger"
           },
           "width": 320,
           "height": 640,
@@ -2651,8 +2651,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-12-ledger-filters.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Ledger Filters",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Ledger Filters"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Ledger Filters",
+            "en": "NES DebtLedger (Android) — Ledger Filters"
           },
           "width": 320,
           "height": 640,
@@ -2662,8 +2662,8 @@
         {
           "src": "assets/projects/nes-accounting/02-nes-debtledger-android-qa-40-whatsapp-after-save.png",
           "caption": {
-            "ar": "NES DebtLedger (أندرويد QA قبل التوقيع) — Whatsapp After Save",
-            "en": "NES DebtLedger (Android Pre-Sign QA) — Whatsapp After Save"
+            "ar": "NES DebtLedger (تطبيق أندرويد) — Whatsapp After Save",
+            "en": "NES DebtLedger (Android) — Whatsapp After Save"
           },
           "width": 320,
           "height": 640,
@@ -2883,8 +2883,8 @@
         "architecture": [
           "هندسة كتالوج رئيسي يغطي 20 قسمًا (CAT-01 إلى CAT-20)، و129 فئة فرعية (L2)، و159 فئة اختيارية (L3)، و351 نوع منتج.",
           "بناء 388 سمة فريدة و4,977 ارتباط سمات محلولًا، مع 181 علامة تجارية و130 وسمًا و81 مجموعة و204 قاعدة RBAC و190 زوج تداخل بين الأقسام.",
-          "توسيع المرحلة الثانية (404 ملفات) لتشمل 272 كلمة مفتاحية، و136 مرادفًا سياقيًا، و1,562 مدخل ترجمة، و334 ربط تصنيف خارجي، وملف validation_rules.json التنفيذي.",
-          "منظومة اختبارات آلية (run_phase2_tests.py) حققت 15/15 في اختبارات التحقق و10/10 في اختبارات الطفرة (Mutation Tests).",
+          "توسيع المرحلة الثانية (404 ملفات) لتشمل 272 كلمة مفتاحية، و136 مرادفًا سياقيًا، و1,562 مدخل ترجمة، و334 ربط تصنيف خارجي، وقواعد تحقق تنفيذية آلية.",
+          "منظومة اختبارات آلية حققت 15/15 في اختبارات التحقق و10/10 في اختبارات الطفرة (Mutation Tests).",
           "خارطة بناء المنصة الكاملة: واجهة متجر بثلاث لغات، عزل المتاجر، تكاملات الدفع والشحن الإثيوبية، ونقاط البيع والمخزون دون اتصال، وتطبيقات Android/iOS."
         ],
         "impact": [
@@ -2902,8 +2902,8 @@
         "architecture": [
           "Master catalog spanning 20 departments (CAT-01 to CAT-20), 129 L2 categories, 159 optional L3 categories, and 351 product types.",
           "Engineered 388 unique attributes, 4,977 resolved attribute bindings, 181 brands, 130 tags, 81 collections, 204 RBAC rules, and 190 overlap pairs.",
-          "Phase 2 expansion (404 files) adding 272 keywords, 136 contextual synonyms, 1,562 translation entries, 334 external taxonomy mappings, and executable validation_rules.json.",
-          "Automated QA suite (run_phase2_tests.py) passing 15/15 validation tests and 10/10 mutation tests.",
+          "Phase 2 expansion (404 files) adding 272 keywords, 136 contextual synonyms, 1,562 translation entries, 334 external taxonomy mappings, and executable validation rules.",
+          "Automated QA suite passing 15/15 validation tests and 10/10 mutation tests.",
           "Full-platform build scope covering a 3-language storefront, vendor store isolation, Ethiopian payment/shipping integrations, offline POS/inventory, and Android/iOS apps."
         ],
         "impact": [
@@ -3267,7 +3267,7 @@
           "محرك NES NEXT للبحث المعرفي الهجين (BM25 / RRF) وتضمينات المتجهات مع فهرسة SQLite FTS5.",
           "مختبر NES Speaker Intelligence Lab لمعالجة الصوت محليًا عبر ONNX Runtime وSherpa-ONNX وWhisper.cpp وكشف النشاط الصوتي (VAD) وتمييز المتحدثين.",
           "قسم NES Robotics المبني على ESP32 وESP32-CAM وFreeRTOS وThree.js وWebSocket وBLE (إلى جانب أعمال ATmega328P وMPU6050).",
-          "خادم الروبوت AION-PRODUCTION-UNIFIED بـ Node.js وGemini Live API مع ربط الهوية بأثر رجعي والتعرف التلقائي على الزوار والعارضين."
+          "خادم الروبوت AION بـ Node.js وGemini Live API مع ربط الهوية بأثر رجعي والتعرف التلقائي على الزوار والعارضين."
         ],
         "impact": [
           "بناء منظومة معرفية وصوتية تعمل محليًا بزمن استجابة منخفض ودون اعتماد حصري على الاتصال السحابي.",
@@ -3416,7 +3416,7 @@
       },
       "description": {
         "ar": "أداة اختبار آلي بلغة Python تنفذ 15 اختبار تحقق من المخطط و10 اختبارات طفرة على 404 ملفات لضمان خلو التصنيفات والسمات من التضارب.",
-        "en": "Automated Python test runner (run_phase2_tests.py) executing 15 schema validation checks and 10 mutation tests across 404 master catalog files."
+        "en": "Automated Python test runner executing 15 schema validation checks and 10 mutation tests across 404 master catalog files."
       },
       "tech": [
         "Python",
