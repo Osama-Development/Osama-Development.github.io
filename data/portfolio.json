@@ -40,12 +40,12 @@
       "en": "Yemeni"
     },
     "relocation": {
-      "ar": "جاهز للانتقال والعمل في المملكة العربية السعودية ودول الخليج",
-      "en": "Available for relocation and employment in Saudi Arabia and the Gulf region"
+      "ar": "جاهز للعمل والسفر خارج البلاد",
+      "en": "Available for Employment & International Travel"
     },
     "statusBadge": {
-      "ar": "جاهز للانتقال · السعودية والخليج",
-      "en": "Open to Relocate · KSA & Gulf"
+      "ar": "جاهز للعمل والسفر خارج البلاد",
+      "en": "Available · International Travel"
     },
     "location": {
       "ar": "التعزية، تعز، الجمهورية اليمنية",
@@ -61,8 +61,8 @@
       "en": "Software Engineer, Systems Analyst and University Teaching Assistant in Information Technology and Information Systems, combining practical engineering experience with academic instruction, applied research and technology development. I specialize in analyzing organizational and commercial processes and translating business requirements into software architectures, data models and integrated digital solutions, with an emphasis on operational efficiency, data integrity, scalability, maintainability and long-term sustainability.\n\nMy practical experience spans the software development life cycle (SDLC), from problem analysis, requirements engineering and architectural design through application development, systems integration, testing, deployment and technical support. My areas of work include enterprise resource planning (ERP), financial and accounting systems, e-commerce, academic management platforms, web, mobile and desktop applications, and local, cloud and hybrid deployment environments.\n\nMy research and development activities encompass applied artificial intelligence, knowledge engineering, data engineering, algorithmic optimization and distributed systems. I incorporate AI-assisted and specification-driven development practices into software engineering workflows, directing coding agents to implement technical designs, reviewing generated outputs and validating application behavior against defined requirements.\n\nAlongside my engineering practice, I teach advanced undergraduate courses in Artificial Intelligence, the Internet of Things, Integrative Programming, Database Management and Web Application Development. My academic experience includes teaching approximately 300 students, supervising more than 15 applied technical projects, supporting the management of a university training program serving over 700 participants and directly training approximately 100 students."
     },
     "careerObjective": {
-      "ar": "أسعى إلى توظيف خبرتي الهندسية والأكاديمية في تطوير الأنظمة والمنتجات الرقمية التي تعالج تحديات تشغيلية ومؤسسية فعلية، والمساهمة في تحسين العمليات والتحول الرقمي وتكامل الأنظمة وتطبيقات الذكاء الاصطناعي، ضمن بيئة مهنية تدعم البحث والتطوير والابتكار والعمل الجماعي ونقل المعرفة. تشمل توجهاتي المهنية العمل في هندسة البرمجيات وتحليل وتصميم النظم، وتطوير وتنفيذ الأنظمة المؤسسية، وتكامل التطبيقات ودعمها، وهندسة الحلول الرقمية، والذكاء الاصطناعي التطبيقي وهندسة البيانات، والتدريب التقني والتعليم الأكاديمي. متاح للفرص المهنية والتعاون الهندسي والبحثي والتدريب التقني، ومستعد للانتقال والعمل في المملكة العربية السعودية ودول الخليج.",
-      "en": "I aim to apply my engineering and academic experience to the development of software systems and digital products that address practical business and operational challenges. I am particularly interested in contributing to business process improvement, digital transformation, systems integration and applied artificial intelligence within organizations that value engineering quality, research, innovation, collaboration and knowledge sharing. My professional interests include software engineering, systems analysis and design, enterprise application development and implementation, ERP solutions, application integration and support, digital solutions engineering, applied artificial intelligence, data engineering, technical training and higher education. Available for professional opportunities, engineering and research collaboration, and technical training engagements. Ready to relocate and work in Saudi Arabia and the Gulf region."
+      "ar": "أسعى إلى توظيف خبرتي الهندسية والأكاديمية في تطوير الأنظمة والمنتجات الرقمية التي تعالج تحديات تشغيلية ومؤسسية فعلية، والمساهمة في تحسين العمليات والتحول الرقمي وتكامل الأنظمة وتطبيقات الذكاء الاصطناعي، ضمن بيئة مهنية تدعم البحث والتطوير والابتكار والعمل الجماعي ونقل المعرفة. تشمل توجهاتي المهنية العمل في هندسة البرمجيات وتحليل وتصميم النظم، وتطوير وتنفيذ الأنظمة المؤسسية، وتكامل التطبيقات ودعمها، وهندسة الحلول الرقمية، والذكاء الاصطناعي التطبيقي وهندسة البيانات، والتدريب التقني والتعليم الأكاديمي. متاح للفرص المهنية والتعاون الهندسي والبحثي والتدريب التقني، وجاهز للعمل والسفر خارج البلاد.",
+      "en": "I aim to apply my engineering and academic experience to the development of software systems and digital products that address practical business and operational challenges. I am particularly interested in contributing to business process improvement, digital transformation, systems integration and applied artificial intelligence within organizations that value engineering quality, research, innovation, collaboration and knowledge sharing. My professional interests include software engineering, systems analysis and design, enterprise application development and implementation, ERP solutions, application integration and support, digital solutions engineering, applied artificial intelligence, data engineering, technical training and higher education. Available for professional opportunities, engineering and research collaboration, and technical training engagements. Available for employment and international travel."
     },
     "aboutTagline": {
       "ar": {
@@ -81,7 +81,7 @@
         "Offline-First Sync (CDC)",
         "RAG & CP-SAT Optimization"
       ],
-      "relocation": "Saudi Arabia (Immediate)",
+      "relocation": "Open (International Travel)",
       "status": "Available"
     },
     "shortName": {
